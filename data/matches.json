@@ -11,11 +11,16 @@
         "渡辺剛"
       ],
       "broadcast_jp": [
-        "WOWOWオンデマンド",
-        "Leminoプレミアム"
+        "WOWOW",
+        "Lemino"
       ],
       "broadcast_confirmed": true,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "フェイエノールト"
+      ]
     },
     {
       "id": "2026-12-09T05:00+09:00-aston-villa-psg",
@@ -27,11 +32,16 @@
         "鈴木彩艶"
       ],
       "broadcast_jp": [
-        "WOWOWオンデマンド",
-        "Leminoプレミアム"
+        "WOWOW",
+        "Lemino"
       ],
       "broadcast_confirmed": true,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "アストン・ヴィラ"
+      ]
     },
     {
       "id": "2026-12-09T05:00+09:00-bayern-slavia-praha",
@@ -43,11 +53,16 @@
         "伊藤洋輝"
       ],
       "broadcast_jp": [
-        "WOWOWオンデマンド",
-        "Leminoプレミアム"
+        "WOWOW",
+        "Lemino"
       ],
       "broadcast_confirmed": true,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "バイエルン"
+      ]
     },
     {
       "id": "2026-12-10T02:45+09:00-slovan-bratislava-shakhtar",
@@ -59,11 +74,16 @@
         "松岡大起"
       ],
       "broadcast_jp": [
-        "WOWOWオンデマンド",
-        "Leminoプレミアム"
+        "WOWOW",
+        "Lemino"
       ],
       "broadcast_confirmed": true,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        ""
+      ]
     },
     {
       "id": "2026-12-10T05:00+09:00-psv-atletico-madrid",
@@ -75,11 +95,16 @@
         "佐野航大"
       ],
       "broadcast_jp": [
-        "WOWOWオンデマンド",
-        "Leminoプレミアム"
+        "WOWOW",
+        "Lemino"
       ],
       "broadcast_confirmed": true,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "PSV"
+      ]
     },
     {
       "id": "2026-12-10T05:00+09:00-stuttgart-lille",
@@ -91,11 +116,16 @@
         "上田綺世"
       ],
       "broadcast_jp": [
-        "WOWOWオンデマンド",
-        "Leminoプレミアム"
+        "WOWOW",
+        "Lemino"
       ],
       "broadcast_confirmed": true,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "リール"
+      ]
     },
     {
       "id": "2026-12-11T02:45+09:00-anderlecht-hoffenheim",
@@ -107,10 +137,15 @@
         "町田浩樹"
       ],
       "broadcast_jp": [
-        "WOWOWオンデマンド"
+        "WOWOW"
       ],
       "broadcast_confirmed": true,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "ホッフェンハイム"
+      ]
     },
     {
       "id": "2026-12-11T02:45+09:00-az-sturm-graz",
@@ -123,10 +158,16 @@
         "市原吏音"
       ],
       "broadcast_jp": [
-        "WOWOWオンデマンド"
+        "WOWOW"
       ],
       "broadcast_confirmed": true,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "AZ",
+        "AZ"
+      ]
     },
     {
       "id": "2026-12-11T02:45+09:00-jagiellonia-crystal-palace",
@@ -140,10 +181,17 @@
         "冨安健洋"
       ],
       "broadcast_jp": [
-        "WOWOWオンデマンド"
+        "WOWOW"
       ],
       "broadcast_confirmed": true,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "ヤギエロニア",
+        "クリスタル・パレス",
+        "クリスタル・パレス"
+      ]
     },
     {
       "id": "2026-12-11T02:45+09:00-copenhagen-lugano",
@@ -155,10 +203,15 @@
         "鈴木淳之介"
       ],
       "broadcast_jp": [
-        "WOWOWオンデマンド"
+        "WOWOW"
       ],
       "broadcast_confirmed": true,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        ""
+      ]
     },
     {
       "id": "2026-12-11T02:45+09:00-iberia1999-red-star",
@@ -170,10 +223,15 @@
         "中山雄太"
       ],
       "broadcast_jp": [
-        "WOWOWオンデマンド"
+        "WOWOW"
       ],
       "broadcast_confirmed": true,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        ""
+      ]
     },
     {
       "id": "2026-12-11T02:45+09:00-freiburg-panathinaikos",
@@ -187,10 +245,17 @@
         "山本理仁"
       ],
       "broadcast_jp": [
-        "WOWOWオンデマンド"
+        "WOWOW"
       ],
       "broadcast_confirmed": true,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "フライブルク",
+        "フライブルク",
+        "フライブルク"
+      ]
     },
     {
       "id": "2026-12-11T05:00+09:00-lyon-union-sg",
@@ -203,10 +268,16 @@
         "ハーフナー・ニッキ"
       ],
       "broadcast_jp": [
-        "WOWOWオンデマンド"
+        "WOWOW"
       ],
       "broadcast_confirmed": true,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "リヨン",
+        "ユニオンSG"
+      ]
     },
     {
       "id": "2026-12-11T05:00+09:00-salzburg-sparta-praha",
@@ -218,10 +289,15 @@
         "北野颯太"
       ],
       "broadcast_jp": [
-        "WOWOWオンデマンド"
+        "WOWOW"
       ],
       "broadcast_confirmed": true,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        ""
+      ]
     },
     {
       "id": "2026-12-11T05:00+09:00-real-sociedad-torrense",
@@ -233,10 +309,15 @@
         "久保建英"
       ],
       "broadcast_jp": [
-        "WOWOWオンデマンド"
+        "WOWOW"
       ],
       "broadcast_confirmed": true,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "レアル・ソシエダ"
+      ]
     },
     {
       "id": "2026-12-11T05:00+09:00-brighton-monaco",
@@ -248,10 +329,15 @@
         "南野拓実"
       ],
       "broadcast_jp": [
-        "WOWOWオンデマンド"
+        "WOWOW"
       ],
       "broadcast_confirmed": true,
-      "note": "三笘薫は離脱中・登録外"
+      "note": "三笘薫は離脱中・登録外",
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "モナコ"
+      ]
     },
     {
       "id": "2026-12-11T05:00+09:00-sint-truiden-ajax",
@@ -266,10 +352,18 @@
         "荒木遼太郎"
       ],
       "broadcast_jp": [
-        "WOWOWオンデマンド"
+        "WOWOW"
       ],
       "broadcast_confirmed": true,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "シント＝トロイデン",
+        "シント＝トロイデン",
+        "シント＝トロイデン",
+        "シント＝トロイデン"
+      ]
     },
     {
       "id": "2026-12-12T04:30+09:00-hamburger-sv-schalke",
@@ -284,7 +378,12 @@
         "DAZN"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "シャルケ"
+      ]
     },
     {
       "id": "2026-12-12T04:45+09:00-genk-oh-leuven",
@@ -300,7 +399,13 @@
         "DAZN"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "",
+        ""
+      ]
     },
     {
       "id": "2026-12-12T23:00+09:00-cagliari-venezia",
@@ -315,7 +420,12 @@
         "DAZN"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "カリアリ"
+      ]
     },
     {
       "id": "2026-12-13T00:00+09:00-ipswich-newcastle",
@@ -327,10 +437,15 @@
         "前田大然"
       ],
       "broadcast_jp": [
-        "U-NEXTサッカーパック"
+        "U-NEXT"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "イプスウィッチ"
+      ]
     },
     {
       "id": "2026-12-13T00:00+09:00-liverpool-leeds",
@@ -343,10 +458,16 @@
         "田中碧"
       ],
       "broadcast_jp": [
-        "U-NEXTサッカーパック"
+        "U-NEXT"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "リヴァプール",
+        "リーズ"
+      ]
     },
     {
       "id": "2026-12-13T00:00+09:00-kortrijk-lommel",
@@ -361,7 +482,12 @@
         "DAZN"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        ""
+      ]
     },
     {
       "id": "2026-12-13T02:30+09:00-gladbach-frankfurt",
@@ -381,7 +507,17 @@
         "DAZN"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "ボルシアMG",
+        "ボルシアMG",
+        "ボルシアMG",
+        "ボルシアMG",
+        "フランクフルト",
+        "フランクフルト"
+      ]
     },
     {
       "id": "2026-12-13T04:45+09:00-le-havre-le-mans",
@@ -398,7 +534,14 @@
         "DAZN"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "ル・アーヴル",
+        "ル・アーヴル",
+        "ル・アーヴル"
+      ]
     },
     {
       "id": "2026-12-13T20:15+09:00-psv-telstar",
@@ -413,7 +556,12 @@
         "U-NEXT"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "PSV"
+      ]
     },
     {
       "id": "2026-12-13T21:30+09:00-anderlecht-charleroi",
@@ -428,7 +576,12 @@
         "DAZN"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        ""
+      ]
     },
     {
       "id": "2026-12-13T22:00+09:00-atletico-madrid-valencia",
@@ -444,7 +597,12 @@
         "U-NEXT"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "バレンシア"
+      ]
     },
     {
       "id": "2026-12-13T22:30+09:00-groningen-feyenoord",
@@ -459,7 +617,12 @@
         "U-NEXT"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "フェイエノールト"
+      ]
     },
     {
       "id": "2026-12-13T23:00+09:00-brighton-everton",
@@ -469,10 +632,13 @@
       "away": "エヴァートン",
       "japanese_players": [],
       "broadcast_jp": [
-        "U-NEXTサッカーパック"
+        "U-NEXT"
       ],
       "broadcast_confirmed": false,
-      "note": "三笘薫は離脱中"
+      "note": "三笘薫は離脱中",
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": []
     },
     {
       "id": "2026-12-13T23:00+09:00-lorient-lille",
@@ -487,7 +653,12 @@
         "DAZN"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "リール"
+      ]
     },
     {
       "id": "2026-12-13T23:30+09:00-mainz-freiburg",
@@ -506,7 +677,16 @@
         "DAZN"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "マインツ",
+        "マインツ",
+        "フライブルク",
+        "フライブルク",
+        "フライブルク"
+      ]
     },
     {
       "id": "2026-12-14T00:00+09:00-club-brugge-westerlo",
@@ -523,7 +703,14 @@
         "DAZN"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "",
+        "",
+        ""
+      ]
     },
     {
       "id": "2026-12-14T00:45+09:00-az-nec",
@@ -539,7 +726,13 @@
         "U-NEXT"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "AZ",
+        "AZ"
+      ]
     },
     {
       "id": "2026-12-14T01:15+09:00-rennes-monaco",
@@ -554,7 +747,12 @@
         "DAZN"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "モナコ"
+      ]
     },
     {
       "id": "2026-12-14T01:30+09:00-hoffenheim-bayern",
@@ -570,7 +768,13 @@
         "DAZN"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "ホッフェンハイム",
+        "バイエルン"
+      ]
     },
     {
       "id": "2026-12-14T01:30+09:00-coventry-aston-villa",
@@ -583,10 +787,16 @@
         "鈴木彩艶"
       ],
       "broadcast_jp": [
-        "U-NEXTサッカーパック"
+        "U-NEXT"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "コヴェントリー",
+        "アストン・ヴィラ"
+      ]
     },
     {
       "id": "2026-12-14T02:30+09:00-real-sociedad-getafe",
@@ -602,7 +812,12 @@
         "U-NEXT"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "レアル・ソシエダ"
+      ]
     },
     {
       "id": "2026-12-14T02:30+09:00-mechelen-union-sg",
@@ -617,7 +832,12 @@
         "DAZN"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "ユニオンSG"
+      ]
     },
     {
       "id": "2026-12-14T03:15+09:00-gent-sint-truiden",
@@ -635,7 +855,15 @@
         "DAZN"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "シント＝トロイデン",
+        "シント＝トロイデン",
+        "シント＝トロイデン",
+        "シント＝トロイデン"
+      ]
     },
     {
       "id": "2026-12-14T04:00+09:00-crystal-palace-man-utd",
@@ -648,10 +876,16 @@
         "冨安健洋"
       ],
       "broadcast_jp": [
-        "U-NEXTサッカーパック"
+        "U-NEXT"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "クリスタル・パレス",
+        "クリスタル・パレス"
+      ]
     },
     {
       "id": "2026-12-14T04:45+09:00-lyon-marseille",
@@ -666,7 +900,12 @@
         "DAZN"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "リヨン"
+      ]
     },
     {
       "id": "2026-12-15T05:00+09:00-hull-city-tottenham",
@@ -678,10 +917,47 @@
         "守田英正"
       ],
       "broadcast_jp": [
-        "U-NEXTサッカーパック"
+        "U-NEXT"
       ],
       "broadcast_confirmed": false,
-      "note": null
+      "note": null,
+      "category": "club",
+      "time_tbd": false,
+      "player_teams": [
+        "ハル・シティ"
+      ]
+    },
+    {
+      "id": "2027-03-25T19:00+09:00-japan-tbd",
+      "kickoff_jst": "2027-03-25T19:00:00+09:00",
+      "competition": "キリンチャレンジカップ2027",
+      "home": "日本",
+      "away": "対戦国未定",
+      "japanese_players": [],
+      "broadcast_jp": [
+        "未発表"
+      ],
+      "broadcast_confirmed": false,
+      "note": "対戦国・時刻・放送未定",
+      "category": "japan",
+      "time_tbd": true,
+      "player_teams": []
+    },
+    {
+      "id": "2027-03-30T19:00+09:00-japan-tbd",
+      "kickoff_jst": "2027-03-30T19:00:00+09:00",
+      "competition": "キリンチャレンジカップ2027",
+      "home": "日本",
+      "away": "対戦国未定",
+      "japanese_players": [],
+      "broadcast_jp": [
+        "未発表"
+      ],
+      "broadcast_confirmed": false,
+      "note": "対戦国・時刻・放送未定",
+      "category": "japan",
+      "time_tbd": true,
+      "player_teams": []
     }
   ]
 }

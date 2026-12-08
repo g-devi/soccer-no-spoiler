@@ -34,6 +34,9 @@ class MainActivity : Activity() {
         listView = findViewById(R.id.match_list)
         statusView = findViewById(R.id.status)
         findViewById<Button>(R.id.refresh).setOnClickListener { loadData() }
+        findViewById<Button>(R.id.settings).setOnClickListener {
+            startActivity(android.content.Intent(this, SettingsActivity::class.java))
+        }
 
         loadData()
     }
@@ -54,6 +57,7 @@ class MainActivity : Activity() {
             }
             runOnUiThread {
                 schedule = result
+                result?.let { FilterStore.rememberPlayers(this, it) }
                 loading = false
                 render()
             }
@@ -78,7 +82,7 @@ class MainActivity : Activity() {
         }
 
         val now = OffsetDateTime.now(ZoneId.of("Asia/Tokyo"))
-        val filtered = s.matches.filter { it.kickoff.isAfter(now) }
+        val filtered = s.matches.filter { it.kickoff.isAfter(now) && FilterStore.isVisible(this, it) }
 
         statusView.text = if (filtered.isEmpty()) {
             "今後の試合はありません（データ更新日: ${s.generatedAt}）"
@@ -130,7 +134,7 @@ class MainActivity : Activity() {
                     val v = convertView ?: inflater.inflate(R.layout.row_match, parent, false)
                     val m = row.match
                     val timeFmt = DateTimeFormatter.ofPattern("HH:mm")
-                    v.findViewById<TextView>(R.id.match_time).text = m.kickoff.format(timeFmt)
+                    v.findViewById<TextView>(R.id.match_time).text = if (m.timeTbd) "時刻未定" else m.kickoff.format(timeFmt)
                     v.findViewById<TextView>(R.id.match_fixture).text = m.fixture
                     v.findViewById<TextView>(R.id.match_competition).text = m.competition
                     val playersView = v.findViewById<TextView>(R.id.match_players)

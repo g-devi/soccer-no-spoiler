@@ -2,5 +2,5 @@
 <resources>
     <string name="app_name">ネタバレなし観戦</string>
     <string name="widget_name">次の試合（ネタバレなし）</string>
-    <string name="data_url">https://g-devi.github.io/soccer-no-spoiler/data/matches.json</string>
+    <string name="data_url">https://docs.google.com/spreadsheets/d/1luB8x4l-d5mOvguTHJDHDPYWNURlicm72Hl4RmbDG9A/export?format=csv&amp;gid=0</string>
 </resources>

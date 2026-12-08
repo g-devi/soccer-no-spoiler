@@ -3,17 +3,18 @@ package com.example.nospoiler
 import android.app.PendingIntent
 import android.appwidget.AppWidgetManager
 import android.appwidget.AppWidgetProvider
+import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
+import android.net.Uri
+import android.os.Build
 import android.widget.RemoteViews
-import java.time.OffsetDateTime
-import java.time.ZoneId
-import java.time.format.DateTimeFormatter
-import java.util.Locale
 
 /**
- * Home-screen widget: next 3 future matches only.
- * Past matches simply disappear; nothing about results is ever shown.
+ * Home-screen widget: scrollable list of all future matches,
+ * nearest first. The refresh button reloads the data and scrolls
+ * back to the top (the nearest match). Past matches simply
+ * disappear; nothing about results is ever shown.
  */
 class MatchWidgetProvider : AppWidgetProvider() {
 
@@ -22,45 +23,56 @@ class MatchWidgetProvider : AppWidgetProvider() {
         appWidgetManager: AppWidgetManager,
         appWidgetIds: IntArray
     ) {
-        val pending = goAsync()
-        Thread {
-            try {
-                val schedule = try {
-                    MatchData.load(context)
-                } catch (e: Exception) {
-                    null
-                }
-                val now = OffsetDateTime.now(ZoneId.of("Asia/Tokyo"))
-                val next = schedule?.matches
-                    ?.filter { it.kickoff.isAfter(now) }
-                    ?.take(3)
-                    ?: emptyList()
+        for (id in appWidgetIds) {
+            appWidgetManager.updateAppWidget(id, buildViews(context, id))
+        }
+        appWidgetManager.notifyAppWidgetViewDataChanged(appWidgetIds, R.id.widget_list)
+    }
 
-                val fmt = DateTimeFormatter.ofPattern("M/d（E）HH:mm", Locale.JAPANESE)
-                val lines = next.map { m ->
-                    val players = m.japanesePlayers.joinToString("・")
-                    val detail = if (players.isEmpty()) m.broadcastText
-                        else "$players｜${m.broadcastText}"
-                    "${m.kickoff.format(fmt)}  ${m.fixture}\n$detail"
+    override fun onReceive(context: Context, intent: Intent) {
+        super.onReceive(context, intent)
+        if (intent.action == ACTION_REFRESH) {
+            val manager = AppWidgetManager.getInstance(context)
+            val ids = manager.getAppWidgetIds(
+                ComponentName(context, MatchWidgetProvider::class.java)
+            )
+            for (id in ids) {
+                val views = buildViews(context, id)
+                if (Build.VERSION.SDK_INT >= 31) {
+                    views.setScrollPosition(R.id.widget_list, 0)
                 }
-
-                for (id in appWidgetIds) {
-                    val views = RemoteViews(context.packageName, R.layout.widget_layout)
-                    views.setTextViewText(R.id.widget_match_1, lines.getOrElse(0) { "今後の試合はありません" })
-                    views.setTextViewText(R.id.widget_match_2, lines.getOrElse(1) { "" })
-                    views.setTextViewText(R.id.widget_match_3, lines.getOrElse(2) { "" })
-
-                    val intent = Intent(context, MainActivity::class.java)
-                    val pendingIntent = PendingIntent.getActivity(
-                        context, 0, intent,
-                        PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
-                    )
-                    views.setOnClickPendingIntent(R.id.widget_root, pendingIntent)
-                    appWidgetManager.updateAppWidget(id, views)
-                }
-            } finally {
-                pending.finish()
+                manager.updateAppWidget(id, views)
             }
-        }.start()
+            manager.notifyAppWidgetViewDataChanged(ids, R.id.widget_list)
+        }
+    }
+
+    private fun buildViews(context: Context, appWidgetId: Int): RemoteViews {
+        val views = RemoteViews(context.packageName, R.layout.widget_layout)
+
+        val serviceIntent = Intent(context, MatchWidgetService::class.java).apply {
+            putExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, appWidgetId)
+            data = Uri.parse(toUri(Intent.URI_INTENT_SCHEME))
+        }
+        views.setRemoteAdapter(R.id.widget_list, serviceIntent)
+        views.setEmptyView(R.id.widget_list, R.id.widget_empty)
+
+        val openIntent = PendingIntent.getActivity(
+            context, 0, Intent(context, MainActivity::class.java),
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+        )
+        views.setPendingIntentTemplate(R.id.widget_list, openIntent)
+
+        val refreshIntent = PendingIntent.getBroadcast(
+            context, 1,
+            Intent(context, MatchWidgetProvider::class.java).setAction(ACTION_REFRESH),
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+        )
+        views.setOnClickPendingIntent(R.id.widget_refresh, refreshIntent)
+        return views
+    }
+
+    companion object {
+        const val ACTION_REFRESH = "com.example.nospoiler.WIDGET_REFRESH"
     }
 }
