@@ -1,0 +1,687 @@
+{
+  "generated_at": "2026-12-08T17:39:00+09:00",
+  "matches": [
+    {
+      "id": "2026-12-09T02:45+09:00-viking-feyenoord",
+      "kickoff_jst": "2026-12-09T02:45:00+09:00",
+      "competition": "UEFAチャンピオンズリーグ",
+      "home": "ヴァイキング",
+      "away": "フェイエノールト",
+      "japanese_players": [
+        "渡辺剛"
+      ],
+      "broadcast_jp": [
+        "WOWOWオンデマンド",
+        "Leminoプレミアム"
+      ],
+      "broadcast_confirmed": true,
+      "note": null
+    },
+    {
+      "id": "2026-12-09T05:00+09:00-aston-villa-psg",
+      "kickoff_jst": "2026-12-09T05:00:00+09:00",
+      "competition": "UEFAチャンピオンズリーグ",
+      "home": "アストン・ヴィラ",
+      "away": "PSG",
+      "japanese_players": [
+        "鈴木彩艶"
+      ],
+      "broadcast_jp": [
+        "WOWOWオンデマンド",
+        "Leminoプレミアム"
+      ],
+      "broadcast_confirmed": true,
+      "note": null
+    },
+    {
+      "id": "2026-12-09T05:00+09:00-bayern-slavia-praha",
+      "kickoff_jst": "2026-12-09T05:00:00+09:00",
+      "competition": "UEFAチャンピオンズリーグ",
+      "home": "バイエルン",
+      "away": "スラヴィア・プラハ",
+      "japanese_players": [
+        "伊藤洋輝"
+      ],
+      "broadcast_jp": [
+        "WOWOWオンデマンド",
+        "Leminoプレミアム"
+      ],
+      "broadcast_confirmed": true,
+      "note": null
+    },
+    {
+      "id": "2026-12-10T02:45+09:00-slovan-bratislava-shakhtar",
+      "kickoff_jst": "2026-12-10T02:45:00+09:00",
+      "competition": "UEFAチャンピオンズリーグ",
+      "home": "スロヴァン・ブラチスラヴァ",
+      "away": "シャフタール・ドネツク",
+      "japanese_players": [
+        "松岡大起"
+      ],
+      "broadcast_jp": [
+        "WOWOWオンデマンド",
+        "Leminoプレミアム"
+      ],
+      "broadcast_confirmed": true,
+      "note": null
+    },
+    {
+      "id": "2026-12-10T05:00+09:00-psv-atletico-madrid",
+      "kickoff_jst": "2026-12-10T05:00:00+09:00",
+      "competition": "UEFAチャンピオンズリーグ",
+      "home": "PSV",
+      "away": "アトレティコ・マドリード",
+      "japanese_players": [
+        "佐野航大"
+      ],
+      "broadcast_jp": [
+        "WOWOWオンデマンド",
+        "Leminoプレミアム"
+      ],
+      "broadcast_confirmed": true,
+      "note": null
+    },
+    {
+      "id": "2026-12-10T05:00+09:00-stuttgart-lille",
+      "kickoff_jst": "2026-12-10T05:00:00+09:00",
+      "competition": "UEFAチャンピオンズリーグ",
+      "home": "シュトゥットガルト",
+      "away": "リール",
+      "japanese_players": [
+        "上田綺世"
+      ],
+      "broadcast_jp": [
+        "WOWOWオンデマンド",
+        "Leminoプレミアム"
+      ],
+      "broadcast_confirmed": true,
+      "note": null
+    },
+    {
+      "id": "2026-12-11T02:45+09:00-anderlecht-hoffenheim",
+      "kickoff_jst": "2026-12-11T02:45:00+09:00",
+      "competition": "UEFAヨーロッパリーグ",
+      "home": "アンデルレヒト",
+      "away": "ホッフェンハイム",
+      "japanese_players": [
+        "町田浩樹"
+      ],
+      "broadcast_jp": [
+        "WOWOWオンデマンド"
+      ],
+      "broadcast_confirmed": true,
+      "note": null
+    },
+    {
+      "id": "2026-12-11T02:45+09:00-az-sturm-graz",
+      "kickoff_jst": "2026-12-11T02:45:00+09:00",
+      "competition": "UEFAヨーロッパリーグ",
+      "home": "AZ",
+      "away": "シュトゥルム・グラーツ",
+      "japanese_players": [
+        "毎熊晟矢",
+        "市原吏音"
+      ],
+      "broadcast_jp": [
+        "WOWOWオンデマンド"
+      ],
+      "broadcast_confirmed": true,
+      "note": null
+    },
+    {
+      "id": "2026-12-11T02:45+09:00-jagiellonia-crystal-palace",
+      "kickoff_jst": "2026-12-11T02:45:00+09:00",
+      "competition": "UEFAヨーロッパリーグ",
+      "home": "ヤギエロニア",
+      "away": "クリスタル・パレス",
+      "japanese_players": [
+        "小林友希",
+        "鎌田大地",
+        "冨安健洋"
+      ],
+      "broadcast_jp": [
+        "WOWOWオンデマンド"
+      ],
+      "broadcast_confirmed": true,
+      "note": null
+    },
+    {
+      "id": "2026-12-11T02:45+09:00-copenhagen-lugano",
+      "kickoff_jst": "2026-12-11T02:45:00+09:00",
+      "competition": "UEFAカンファレンスリーグ",
+      "home": "コペンハーゲン",
+      "away": "ルガーノ",
+      "japanese_players": [
+        "鈴木淳之介"
+      ],
+      "broadcast_jp": [
+        "WOWOWオンデマンド"
+      ],
+      "broadcast_confirmed": true,
+      "note": null
+    },
+    {
+      "id": "2026-12-11T02:45+09:00-iberia1999-red-star",
+      "kickoff_jst": "2026-12-11T02:45:00+09:00",
+      "competition": "UEFAカンファレンスリーグ",
+      "home": "イベリア1999",
+      "away": "レッドスター・ベオグラード",
+      "japanese_players": [
+        "中山雄太"
+      ],
+      "broadcast_jp": [
+        "WOWOWオンデマンド"
+      ],
+      "broadcast_confirmed": true,
+      "note": null
+    },
+    {
+      "id": "2026-12-11T02:45+09:00-freiburg-panathinaikos",
+      "kickoff_jst": "2026-12-11T02:45:00+09:00",
+      "competition": "UEFAカンファレンスリーグ",
+      "home": "フライブルク",
+      "away": "パナシナイコス",
+      "japanese_players": [
+        "鈴木唯人",
+        "後藤啓介",
+        "山本理仁"
+      ],
+      "broadcast_jp": [
+        "WOWOWオンデマンド"
+      ],
+      "broadcast_confirmed": true,
+      "note": null
+    },
+    {
+      "id": "2026-12-11T05:00+09:00-lyon-union-sg",
+      "kickoff_jst": "2026-12-11T05:00:00+09:00",
+      "competition": "UEFAヨーロッパリーグ",
+      "home": "リヨン",
+      "away": "ユニオンSG",
+      "japanese_players": [
+        "中村敬斗",
+        "ハーフナー・ニッキ"
+      ],
+      "broadcast_jp": [
+        "WOWOWオンデマンド"
+      ],
+      "broadcast_confirmed": true,
+      "note": null
+    },
+    {
+      "id": "2026-12-11T05:00+09:00-salzburg-sparta-praha",
+      "kickoff_jst": "2026-12-11T05:00:00+09:00",
+      "competition": "UEFAヨーロッパリーグ",
+      "home": "ザルツブルク",
+      "away": "スパルタ・プラハ",
+      "japanese_players": [
+        "北野颯太"
+      ],
+      "broadcast_jp": [
+        "WOWOWオンデマンド"
+      ],
+      "broadcast_confirmed": true,
+      "note": null
+    },
+    {
+      "id": "2026-12-11T05:00+09:00-real-sociedad-torrense",
+      "kickoff_jst": "2026-12-11T05:00:00+09:00",
+      "competition": "UEFAヨーロッパリーグ",
+      "home": "レアル・ソシエダ",
+      "away": "トレンセ",
+      "japanese_players": [
+        "久保建英"
+      ],
+      "broadcast_jp": [
+        "WOWOWオンデマンド"
+      ],
+      "broadcast_confirmed": true,
+      "note": null
+    },
+    {
+      "id": "2026-12-11T05:00+09:00-brighton-monaco",
+      "kickoff_jst": "2026-12-11T05:00:00+09:00",
+      "competition": "UEFAカンファレンスリーグ",
+      "home": "ブライトン",
+      "away": "モナコ",
+      "japanese_players": [
+        "南野拓実"
+      ],
+      "broadcast_jp": [
+        "WOWOWオンデマンド"
+      ],
+      "broadcast_confirmed": true,
+      "note": "三笘薫は離脱中・登録外"
+    },
+    {
+      "id": "2026-12-11T05:00+09:00-sint-truiden-ajax",
+      "kickoff_jst": "2026-12-11T05:00:00+09:00",
+      "competition": "UEFAカンファレンスリーグ",
+      "home": "シント＝トロイデン",
+      "away": "アヤックス",
+      "japanese_players": [
+        "谷口彰悟",
+        "高井幸大",
+        "小久保玲央ブライアン",
+        "荒木遼太郎"
+      ],
+      "broadcast_jp": [
+        "WOWOWオンデマンド"
+      ],
+      "broadcast_confirmed": true,
+      "note": null
+    },
+    {
+      "id": "2026-12-12T04:30+09:00-hamburger-sv-schalke",
+      "kickoff_jst": "2026-12-12T04:30:00+09:00",
+      "competition": "ブンデスリーガ",
+      "home": "ハンブルガーSV",
+      "away": "シャルケ",
+      "japanese_players": [
+        "田中聡"
+      ],
+      "broadcast_jp": [
+        "DAZN"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-12T04:45+09:00-genk-oh-leuven",
+      "kickoff_jst": "2026-12-12T04:45:00+09:00",
+      "competition": "ベルギー・ジュピラー・プロ・リーグ",
+      "home": "ヘンク",
+      "away": "OHルーヴェン",
+      "japanese_players": [
+        "伊東純也",
+        "横山歩夢"
+      ],
+      "broadcast_jp": [
+        "DAZN"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-12T23:00+09:00-cagliari-venezia",
+      "kickoff_jst": "2026-12-12T23:00:00+09:00",
+      "competition": "セリエA",
+      "home": "カリアリ",
+      "away": "ヴェネツィア",
+      "japanese_players": [
+        "菅原由勢"
+      ],
+      "broadcast_jp": [
+        "DAZN"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-13T00:00+09:00-ipswich-newcastle",
+      "kickoff_jst": "2026-12-13T00:00:00+09:00",
+      "competition": "プレミアリーグ",
+      "home": "イプスウィッチ",
+      "away": "ニューカッスル",
+      "japanese_players": [
+        "前田大然"
+      ],
+      "broadcast_jp": [
+        "U-NEXTサッカーパック"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-13T00:00+09:00-liverpool-leeds",
+      "kickoff_jst": "2026-12-13T00:00:00+09:00",
+      "competition": "プレミアリーグ",
+      "home": "リヴァプール",
+      "away": "リーズ",
+      "japanese_players": [
+        "遠藤航",
+        "田中碧"
+      ],
+      "broadcast_jp": [
+        "U-NEXTサッカーパック"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-13T00:00+09:00-kortrijk-lommel",
+      "kickoff_jst": "2026-12-13T00:00:00+09:00",
+      "competition": "ベルギー・ジュピラー・プロ・リーグ",
+      "home": "コルトレイク",
+      "away": "ロンメル",
+      "japanese_players": [
+        "倍井謙"
+      ],
+      "broadcast_jp": [
+        "DAZN"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-13T02:30+09:00-gladbach-frankfurt",
+      "kickoff_jst": "2026-12-13T02:30:00+09:00",
+      "competition": "ブンデスリーガ",
+      "home": "ボルシアMG",
+      "away": "フランクフルト",
+      "japanese_players": [
+        "板倉滉",
+        "町野修斗",
+        "橋岡大樹",
+        "宇野禅斗",
+        "堂安律",
+        "小杉啓太"
+      ],
+      "broadcast_jp": [
+        "DAZN"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-13T04:45+09:00-le-havre-le-mans",
+      "kickoff_jst": "2026-12-13T04:45:00+09:00",
+      "competition": "リーグ・アン",
+      "home": "ル・アーヴル",
+      "away": "ル・マン",
+      "japanese_players": [
+        "瀬古歩夢",
+        "水多海斗",
+        "中村草太"
+      ],
+      "broadcast_jp": [
+        "DAZN"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-13T20:15+09:00-psv-telstar",
+      "kickoff_jst": "2026-12-13T20:15:00+09:00",
+      "competition": "エールディヴィジ",
+      "home": "PSV",
+      "away": "テルスター",
+      "japanese_players": [
+        "佐野航大"
+      ],
+      "broadcast_jp": [
+        "U-NEXT"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-13T21:30+09:00-anderlecht-charleroi",
+      "kickoff_jst": "2026-12-13T21:30:00+09:00",
+      "competition": "ベルギー・ジュピラー・プロ・リーグ",
+      "home": "アンデルレヒト",
+      "away": "シャルルロワ",
+      "japanese_players": [
+        "名和田我空"
+      ],
+      "broadcast_jp": [
+        "DAZN"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-13T22:00+09:00-atletico-madrid-valencia",
+      "kickoff_jst": "2026-12-13T22:00:00+09:00",
+      "competition": "ラ・リーガ",
+      "home": "アトレティコ・マドリード",
+      "away": "バレンシア",
+      "japanese_players": [
+        "佐藤龍之介"
+      ],
+      "broadcast_jp": [
+        "DAZN",
+        "U-NEXT"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-13T22:30+09:00-groningen-feyenoord",
+      "kickoff_jst": "2026-12-13T22:30:00+09:00",
+      "competition": "エールディヴィジ",
+      "home": "フローニンゲン",
+      "away": "フェイエノールト",
+      "japanese_players": [
+        "渡辺剛"
+      ],
+      "broadcast_jp": [
+        "U-NEXT"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-13T23:00+09:00-brighton-everton",
+      "kickoff_jst": "2026-12-13T23:00:00+09:00",
+      "competition": "プレミアリーグ",
+      "home": "ブライトン",
+      "away": "エヴァートン",
+      "japanese_players": [],
+      "broadcast_jp": [
+        "U-NEXTサッカーパック"
+      ],
+      "broadcast_confirmed": false,
+      "note": "三笘薫は離脱中"
+    },
+    {
+      "id": "2026-12-13T23:00+09:00-lorient-lille",
+      "kickoff_jst": "2026-12-13T23:00:00+09:00",
+      "competition": "リーグ・アン",
+      "home": "ロリアン",
+      "away": "リール",
+      "japanese_players": [
+        "上田綺世"
+      ],
+      "broadcast_jp": [
+        "DAZN"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-13T23:30+09:00-mainz-freiburg",
+      "kickoff_jst": "2026-12-13T23:30:00+09:00",
+      "competition": "ブンデスリーガ",
+      "home": "マインツ",
+      "away": "フライブルク",
+      "japanese_players": [
+        "佐野海舟",
+        "川崎颯太",
+        "鈴木唯人",
+        "後藤啓介",
+        "山本理仁"
+      ],
+      "broadcast_jp": [
+        "DAZN"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-14T00:00+09:00-club-brugge-westerlo",
+      "kickoff_jst": "2026-12-14T00:00:00+09:00",
+      "competition": "ベルギー・ジュピラー・プロ・リーグ",
+      "home": "クルブ・ブルッヘ",
+      "away": "ウェステルロー",
+      "japanese_players": [
+        "木村誠二",
+        "坂本一彩",
+        "齋藤俊輔"
+      ],
+      "broadcast_jp": [
+        "DAZN"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-14T00:45+09:00-az-nec",
+      "kickoff_jst": "2026-12-14T00:45:00+09:00",
+      "competition": "エールディヴィジ",
+      "home": "AZ",
+      "away": "NEC",
+      "japanese_players": [
+        "毎熊晟矢",
+        "市原吏音"
+      ],
+      "broadcast_jp": [
+        "U-NEXT"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-14T01:15+09:00-rennes-monaco",
+      "kickoff_jst": "2026-12-14T01:15:00+09:00",
+      "competition": "リーグ・アン",
+      "home": "レンヌ",
+      "away": "モナコ",
+      "japanese_players": [
+        "南野拓実"
+      ],
+      "broadcast_jp": [
+        "DAZN"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-14T01:30+09:00-hoffenheim-bayern",
+      "kickoff_jst": "2026-12-14T01:30:00+09:00",
+      "competition": "ブンデスリーガ",
+      "home": "ホッフェンハイム",
+      "away": "バイエルン",
+      "japanese_players": [
+        "町田浩樹",
+        "伊藤洋輝"
+      ],
+      "broadcast_jp": [
+        "DAZN"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-14T01:30+09:00-coventry-aston-villa",
+      "kickoff_jst": "2026-12-14T01:30:00+09:00",
+      "competition": "プレミアリーグ",
+      "home": "コヴェントリー",
+      "away": "アストン・ヴィラ",
+      "japanese_players": [
+        "坂元達裕",
+        "鈴木彩艶"
+      ],
+      "broadcast_jp": [
+        "U-NEXTサッカーパック"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-14T02:30+09:00-real-sociedad-getafe",
+      "kickoff_jst": "2026-12-14T02:30:00+09:00",
+      "competition": "ラ・リーガ",
+      "home": "レアル・ソシエダ",
+      "away": "ヘタフェ",
+      "japanese_players": [
+        "久保建英"
+      ],
+      "broadcast_jp": [
+        "DAZN",
+        "U-NEXT"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-14T02:30+09:00-mechelen-union-sg",
+      "kickoff_jst": "2026-12-14T02:30:00+09:00",
+      "competition": "ベルギー・ジュピラー・プロ・リーグ",
+      "home": "メヘレン",
+      "away": "ユニオンSG",
+      "japanese_players": [
+        "ハーフナー・ニッキ"
+      ],
+      "broadcast_jp": [
+        "DAZN"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-14T03:15+09:00-gent-sint-truiden",
+      "kickoff_jst": "2026-12-14T03:15:00+09:00",
+      "competition": "ベルギー・ジュピラー・プロ・リーグ",
+      "home": "ヘント",
+      "away": "シント＝トロイデン",
+      "japanese_players": [
+        "谷口彰悟",
+        "高井幸大",
+        "小久保玲央ブライアン",
+        "荒木遼太郎"
+      ],
+      "broadcast_jp": [
+        "DAZN"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-14T04:00+09:00-crystal-palace-man-utd",
+      "kickoff_jst": "2026-12-14T04:00:00+09:00",
+      "competition": "プレミアリーグ",
+      "home": "クリスタル・パレス",
+      "away": "マンチェスター・ユナイテッド",
+      "japanese_players": [
+        "鎌田大地",
+        "冨安健洋"
+      ],
+      "broadcast_jp": [
+        "U-NEXTサッカーパック"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-14T04:45+09:00-lyon-marseille",
+      "kickoff_jst": "2026-12-14T04:45:00+09:00",
+      "competition": "リーグ・アン",
+      "home": "リヨン",
+      "away": "マルセイユ",
+      "japanese_players": [
+        "中村敬斗"
+      ],
+      "broadcast_jp": [
+        "DAZN"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-15T05:00+09:00-hull-city-tottenham",
+      "kickoff_jst": "2026-12-15T05:00:00+09:00",
+      "competition": "プレミアリーグ",
+      "home": "ハル・シティ",
+      "away": "トッテナム",
+      "japanese_players": [
+        "守田英正"
+      ],
+      "broadcast_jp": [
+        "U-NEXTサッカーパック"
+      ],
+      "broadcast_confirmed": false,
+      "note": null
+    }
+  ]
+}

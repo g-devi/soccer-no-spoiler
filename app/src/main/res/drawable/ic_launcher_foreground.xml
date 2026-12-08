@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simple soccer-ball-ish vector: white circle with dark pentagon patches. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,14 a40,40 0 1,0 0.001,0 Z" />
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M54,38 L69,49 L63,67 L45,67 L39,49 Z" />
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M54,14 L60,26 L48,26 Z" />
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M20,44 L33,47 L29,59 L17,55 Z" />
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M88,44 L91,55 L79,59 L75,47 Z" />
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M36,86 L45,76 L54,84 L46,94 Z" />
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M72,86 L62,94 L54,84 L63,76 Z" />
+</vector>
