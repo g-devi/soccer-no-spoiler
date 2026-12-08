@@ -3,6 +3,10 @@ name: Build APK
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'data/**'
+      - 'README.md'
+      - 'index.html'
   workflow_dispatch:
 
 jobs:
