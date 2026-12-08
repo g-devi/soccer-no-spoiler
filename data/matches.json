@@ -19,7 +19,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "フェイエノールト"
+        "フェイエノールト・ロッテルダム"
+      ],
+      "player_leagues": [
+        "エールディヴィジ"
       ]
     },
     {
@@ -40,7 +43,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "アストン・ヴィラ"
+        "アストン・ヴィラFC"
+      ],
+      "player_leagues": [
+        "プレミアリーグ"
       ]
     },
     {
@@ -61,7 +67,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "バイエルン"
+        "FCバイエルン・ミュンヘン"
+      ],
+      "player_leagues": [
+        "ブンデスリーガ"
       ]
     },
     {
@@ -82,7 +91,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        ""
+        "ŠKスロヴァン・ブラチスラヴァ"
+      ],
+      "player_leagues": [
+        "スロバキア・ニケリーガ"
       ]
     },
     {
@@ -103,7 +115,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "PSV"
+        "PSVアイントホーフェン"
+      ],
+      "player_leagues": [
+        "エールディヴィジ"
       ]
     },
     {
@@ -124,7 +139,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "リール"
+        "リールOSC"
+      ],
+      "player_leagues": [
+        "リーグ・アン"
       ]
     },
     {
@@ -144,7 +162,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "ホッフェンハイム"
+        "TSG1899ホッフェンハイム"
+      ],
+      "player_leagues": [
+        "ブンデスリーガ"
       ]
     },
     {
@@ -165,8 +186,12 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "AZ",
-        "AZ"
+        "AZアルクマール",
+        "AZアルクマール"
+      ],
+      "player_leagues": [
+        "エールディヴィジ",
+        "エールディヴィジ"
       ]
     },
     {
@@ -188,9 +213,14 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "ヤギエロニア",
-        "クリスタル・パレス",
-        "クリスタル・パレス"
+        "ヤギエロニア・ビャウィストク",
+        "クリスタル・パレスFC",
+        "クリスタル・パレスFC"
+      ],
+      "player_leagues": [
+        "ポーランド・エクストラクラサ",
+        "プレミアリーグ",
+        "プレミアリーグ"
       ]
     },
     {
@@ -210,7 +240,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        ""
+        "FCコペンハーゲン"
+      ],
+      "player_leagues": [
+        "デンマーク・スーペルリーガ"
       ]
     },
     {
@@ -230,7 +263,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        ""
+        "レッドスター・ベオグラード"
+      ],
+      "player_leagues": [
+        "セルビア・スーペルリーガ"
       ]
     },
     {
@@ -252,9 +288,14 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "フライブルク",
-        "フライブルク",
-        "フライブルク"
+        "SCフライブルク",
+        "SCフライブルク",
+        "SCフライブルク"
+      ],
+      "player_leagues": [
+        "ブンデスリーガ",
+        "ブンデスリーガ",
+        "ブンデスリーガ"
       ]
     },
     {
@@ -275,8 +316,12 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "リヨン",
-        "ユニオンSG"
+        "オリンピック・リヨン",
+        "ロイヤル・ユニオン・サン＝ジロワーズ"
+      ],
+      "player_leagues": [
+        "リーグ・アン",
+        "ジュピラー・プロ・リーグ"
       ]
     },
     {
@@ -296,7 +341,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        ""
+        "FCレッドブル・ザルツブルク"
+      ],
+      "player_leagues": [
+        "オーストリア・ブンデスリーガ"
       ]
     },
     {
@@ -317,6 +365,9 @@
       "time_tbd": false,
       "player_teams": [
         "レアル・ソシエダ"
+      ],
+      "player_leagues": [
+        "ラ・リーガ"
       ]
     },
     {
@@ -336,7 +387,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "モナコ"
+        "ASモナコ"
+      ],
+      "player_leagues": [
+        "リーグ・アン"
       ]
     },
     {
@@ -359,10 +413,16 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "シント＝トロイデン",
-        "シント＝トロイデン",
-        "シント＝トロイデン",
-        "シント＝トロイデン"
+        "シント＝トロイデンVV",
+        "シント＝トロイデンVV",
+        "シント＝トロイデンVV",
+        "シント＝トロイデンVV"
+      ],
+      "player_leagues": [
+        "ジュピラー・プロ・リーグ",
+        "ジュピラー・プロ・リーグ",
+        "ジュピラー・プロ・リーグ",
+        "ジュピラー・プロ・リーグ"
       ]
     },
     {
@@ -382,7 +442,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "シャルケ"
+        "FCシャルケ04"
+      ],
+      "player_leagues": [
+        "ブンデスリーガ"
       ]
     },
     {
@@ -403,8 +466,12 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "",
-        ""
+        "KRCヘンク",
+        "KRCヘンク"
+      ],
+      "player_leagues": [
+        "ジュピラー・プロ・リーグ",
+        "ジュピラー・プロ・リーグ"
       ]
     },
     {
@@ -424,7 +491,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "カリアリ"
+        "カリアリ・カルチョ"
+      ],
+      "player_leagues": [
+        "セリエA"
       ]
     },
     {
@@ -444,7 +514,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "イプスウィッチ"
+        "イプスウィッチ・タウンFC"
+      ],
+      "player_leagues": [
+        "プレミアリーグ"
       ]
     },
     {
@@ -465,8 +538,12 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "リヴァプール",
-        "リーズ"
+        "リヴァプールFC",
+        "リーズ・ユナイテッドFC"
+      ],
+      "player_leagues": [
+        "プレミアリーグ",
+        "プレミアリーグ"
       ]
     },
     {
@@ -486,7 +563,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        ""
+        "KVコルトレイク"
+      ],
+      "player_leagues": [
+        "ジュピラー・プロ・リーグ"
       ]
     },
     {
@@ -511,12 +591,20 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "ボルシアMG",
-        "ボルシアMG",
-        "ボルシアMG",
-        "ボルシアMG",
-        "フランクフルト",
-        "フランクフルト"
+        "ボルシア・メンヒェングラートバッハ",
+        "ボルシア・メンヒェングラートバッハ",
+        "ボルシア・メンヒェングラートバッハ",
+        "ボルシア・メンヒェングラートバッハ",
+        "アイントラハト・フランクフルト",
+        "アイントラハト・フランクフルト"
+      ],
+      "player_leagues": [
+        "ブンデスリーガ",
+        "ブンデスリーガ",
+        "ブンデスリーガ",
+        "ブンデスリーガ",
+        "ブンデスリーガ",
+        "ブンデスリーガ"
       ]
     },
     {
@@ -538,9 +626,14 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "ル・アーヴル",
-        "ル・アーヴル",
-        "ル・アーヴル"
+        "ル・アーヴルAC",
+        "ル・アーヴルAC",
+        "ル・アーヴルAC"
+      ],
+      "player_leagues": [
+        "リーグ・アン",
+        "リーグ・アン",
+        "リーグ・アン"
       ]
     },
     {
@@ -560,7 +653,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "PSV"
+        "PSVアイントホーフェン"
+      ],
+      "player_leagues": [
+        "エールディヴィジ"
       ]
     },
     {
@@ -580,7 +676,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        ""
+        "ロイヤル・シャルルロワSC"
+      ],
+      "player_leagues": [
+        "ジュピラー・プロ・リーグ"
       ]
     },
     {
@@ -601,7 +700,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "バレンシア"
+        "バレンシアCF"
+      ],
+      "player_leagues": [
+        "ラ・リーガ"
       ]
     },
     {
@@ -621,7 +723,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "フェイエノールト"
+        "フェイエノールト・ロッテルダム"
+      ],
+      "player_leagues": [
+        "エールディヴィジ"
       ]
     },
     {
@@ -638,7 +743,8 @@
       "note": "三笘薫は離脱中",
       "category": "club",
       "time_tbd": false,
-      "player_teams": []
+      "player_teams": [],
+      "player_leagues": []
     },
     {
       "id": "2026-12-13T23:00+09:00-lorient-lille",
@@ -657,7 +763,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "リール"
+        "リールOSC"
+      ],
+      "player_leagues": [
+        "リーグ・アン"
       ]
     },
     {
@@ -681,11 +790,18 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "マインツ",
-        "マインツ",
-        "フライブルク",
-        "フライブルク",
-        "フライブルク"
+        "1.FSVマインツ05",
+        "1.FSVマインツ05",
+        "SCフライブルク",
+        "SCフライブルク",
+        "SCフライブルク"
+      ],
+      "player_leagues": [
+        "ブンデスリーガ",
+        "ブンデスリーガ",
+        "ブンデスリーガ",
+        "ブンデスリーガ",
+        "ブンデスリーガ"
       ]
     },
     {
@@ -707,9 +823,14 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "",
-        "",
-        ""
+        "KVCウェステルロー",
+        "KVCウェステルロー",
+        "KVCウェステルロー"
+      ],
+      "player_leagues": [
+        "ジュピラー・プロ・リーグ",
+        "ジュピラー・プロ・リーグ",
+        "ジュピラー・プロ・リーグ"
       ]
     },
     {
@@ -730,8 +851,12 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "AZ",
-        "AZ"
+        "AZアルクマール",
+        "AZアルクマール"
+      ],
+      "player_leagues": [
+        "エールディヴィジ",
+        "エールディヴィジ"
       ]
     },
     {
@@ -751,7 +876,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "モナコ"
+        "ASモナコ"
+      ],
+      "player_leagues": [
+        "リーグ・アン"
       ]
     },
     {
@@ -772,8 +900,12 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "ホッフェンハイム",
-        "バイエルン"
+        "TSG1899ホッフェンハイム",
+        "FCバイエルン・ミュンヘン"
+      ],
+      "player_leagues": [
+        "ブンデスリーガ",
+        "ブンデスリーガ"
       ]
     },
     {
@@ -794,8 +926,12 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "コヴェントリー",
-        "アストン・ヴィラ"
+        "コヴェントリー・シティFC",
+        "アストン・ヴィラFC"
+      ],
+      "player_leagues": [
+        "プレミアリーグ",
+        "プレミアリーグ"
       ]
     },
     {
@@ -817,6 +953,9 @@
       "time_tbd": false,
       "player_teams": [
         "レアル・ソシエダ"
+      ],
+      "player_leagues": [
+        "ラ・リーガ"
       ]
     },
     {
@@ -836,7 +975,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "ユニオンSG"
+        "ロイヤル・ユニオン・サン＝ジロワーズ"
+      ],
+      "player_leagues": [
+        "ジュピラー・プロ・リーグ"
       ]
     },
     {
@@ -859,10 +1001,16 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "シント＝トロイデン",
-        "シント＝トロイデン",
-        "シント＝トロイデン",
-        "シント＝トロイデン"
+        "シント＝トロイデンVV",
+        "シント＝トロイデンVV",
+        "シント＝トロイデンVV",
+        "シント＝トロイデンVV"
+      ],
+      "player_leagues": [
+        "ジュピラー・プロ・リーグ",
+        "ジュピラー・プロ・リーグ",
+        "ジュピラー・プロ・リーグ",
+        "ジュピラー・プロ・リーグ"
       ]
     },
     {
@@ -883,8 +1031,12 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "クリスタル・パレス",
-        "クリスタル・パレス"
+        "クリスタル・パレスFC",
+        "クリスタル・パレスFC"
+      ],
+      "player_leagues": [
+        "プレミアリーグ",
+        "プレミアリーグ"
       ]
     },
     {
@@ -904,7 +1056,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "リヨン"
+        "オリンピック・リヨン"
+      ],
+      "player_leagues": [
+        "リーグ・アン"
       ]
     },
     {
@@ -924,7 +1079,10 @@
       "category": "club",
       "time_tbd": false,
       "player_teams": [
-        "ハル・シティ"
+        "ハル・シティAFC"
+      ],
+      "player_leagues": [
+        "プレミアリーグ"
       ]
     },
     {
@@ -941,7 +1099,8 @@
       "note": "対戦国・時刻・放送未定",
       "category": "japan",
       "time_tbd": true,
-      "player_teams": []
+      "player_teams": [],
+      "player_leagues": []
     },
     {
       "id": "2027-03-30T19:00+09:00-japan-tbd",
@@ -957,7 +1116,8 @@
       "note": "対戦国・時刻・放送未定",
       "category": "japan",
       "time_tbd": true,
-      "player_teams": []
+      "player_teams": [],
+      "player_leagues": []
     }
   ]
 }

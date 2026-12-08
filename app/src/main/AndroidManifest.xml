@@ -24,6 +24,14 @@
             android:name=".SettingsActivity"
             android:exported="false" />
 
+        <activity
+            android:name=".FilterSettingsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ThemeSettingsActivity"
+            android:exported="false" />
+
         <service
             android:name=".MatchWidgetService"
             android:exported="false"
@@ -31,7 +39,7 @@
 
         <receiver
             android:name=".MatchWidgetProvider"
-            android:exported="false"
+            android:exported="true"
             android:label="@string/widget_name">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />

@@ -27,7 +27,12 @@ class MainActivity : Activity() {
     private lateinit var listView: ListView
     private lateinit var statusView: TextView
 
+    override fun attachBaseContext(newBase: android.content.Context) {
+        super.attachBaseContext(ThemeStore.wrap(newBase))
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
+        ThemeStore.apply(this)
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
@@ -84,10 +89,11 @@ class MainActivity : Activity() {
         val now = OffsetDateTime.now(ZoneId.of("Asia/Tokyo"))
         val filtered = s.matches.filter { it.kickoff.isAfter(now) && FilterStore.isVisible(this, it) }
 
+        val updated = s.generatedAt.replace("T", " ").take(16)
         statusView.text = if (filtered.isEmpty()) {
-            "今後の試合はありません（データ更新日: ${s.generatedAt}）"
+            "今後の試合はありません（更新: $updated）"
         } else {
-            "データ更新日: ${s.generatedAt}"
+            "更新: $updated"
         }
 
         val rows = ArrayList<Row>()
@@ -136,7 +142,7 @@ class MainActivity : Activity() {
                     val timeFmt = DateTimeFormatter.ofPattern("HH:mm")
                     v.findViewById<TextView>(R.id.match_time).text = if (m.timeTbd) "時刻未定" else m.kickoff.format(timeFmt)
                     v.findViewById<TextView>(R.id.match_fixture).text = m.fixture
-                    v.findViewById<TextView>(R.id.match_competition).text = m.competition
+                    v.findViewById<TextView>(R.id.match_competition).text = m.competitionShort
                     val playersView = v.findViewById<TextView>(R.id.match_players)
                     if (m.japanesePlayers.isEmpty()) {
                         playersView.visibility = View.GONE

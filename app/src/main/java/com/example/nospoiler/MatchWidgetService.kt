@@ -43,9 +43,12 @@ class MatchWidgetService : RemoteViewsService() {
             val whenText = if (m.timeTbd) "${m.kickoff.format(dateFmt)} 時刻未定"
                 else m.kickoff.format(fmt)
             val players = m.japanesePlayers.joinToString("・")
-            val detail = if (players.isEmpty()) m.broadcastText
-                else "$players｜${m.broadcastText}"
-            return RemoteViews(context.packageName, R.layout.widget_row).apply {
+            val detail = if (players.isEmpty())
+                "${m.competitionShort}｜${m.broadcastText}"
+            else "${m.competitionShort}｜$players｜${m.broadcastText}"
+            val rowLayout = if (ThemeStore.isDark(context)) R.layout.widget_row_dark
+                else R.layout.widget_row
+            return RemoteViews(context.packageName, rowLayout).apply {
                 setTextViewText(R.id.widget_row_title, "$whenText  ${m.fixture}")
                 setTextViewText(R.id.widget_row_detail, detail)
                 setOnClickFillInIntent(R.id.widget_row_title, Intent())

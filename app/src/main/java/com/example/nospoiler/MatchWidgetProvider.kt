@@ -48,7 +48,8 @@ class MatchWidgetProvider : AppWidgetProvider() {
     }
 
     private fun buildViews(context: Context, appWidgetId: Int): RemoteViews {
-        val views = RemoteViews(context.packageName, R.layout.widget_layout)
+        val layout = if (ThemeStore.isDark(context)) R.layout.widget_layout_dark else R.layout.widget_layout
+        val views = RemoteViews(context.packageName, layout)
 
         val serviceIntent = Intent(context, MatchWidgetService::class.java).apply {
             putExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, appWidgetId)

@@ -18,7 +18,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:text="⚽ 今後の試合"
-            android:textColor="#1B5E20"
+            android:textColor="#2E7D32"
             android:textSize="14sp"
             android:textStyle="bold" />
 
@@ -47,6 +47,6 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="今後の試合はありません"
-        android:textColor="#000000"
+        android:textColor="#1A1C1A"
         android:textSize="13sp" />
 </LinearLayout>

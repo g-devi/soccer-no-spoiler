@@ -10,13 +10,13 @@
         android:id="@+id/widget_row_title"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:textColor="#000000"
+        android:textColor="#1A1C1A"
         android:textSize="13sp" />
 
     <TextView
         android:id="@+id/widget_row_detail"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:textColor="#555555"
+        android:textColor="#5F665F"
         android:textSize="12sp" />
 </LinearLayout>

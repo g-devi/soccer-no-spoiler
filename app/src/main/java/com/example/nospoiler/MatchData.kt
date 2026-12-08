@@ -36,9 +36,21 @@ object MatchData {
         val note: String?,
         val category: String = "club", // club | japan | japan_u
         val timeTbd: Boolean = false,
-        val playerTeams: List<String> = emptyList()
+        val playerTeams: List<String> = emptyList(),
+        val playerLeagues: List<String> = emptyList()
     ) {
         val fixture: String get() = "$home vs $away"
+
+        val competitionShort: String get() = when (competition) {
+            "UEFAチャンピオンズリーグ" -> "CL"
+            "UEFAヨーロッパリーグ" -> "EL"
+            "UEFAカンファレンスリーグ" -> "ECL"
+            "プレミアリーグ" -> "プレミア"
+            "ブンデスリーガ" -> "ブンデス"
+            "ベルギー・ジュピラー・プロ・リーグ" -> "ベルギー"
+            "キリンチャレンジカップ2027" -> "キリンチャレンジカップ"
+            else -> competition
+        }
         val broadcastText: String
             get() = broadcastJp.map { abbreviate(it) }.distinct().joinToString(" / ") +
                 if (broadcastConfirmed) "" else "（配信未確認）"
@@ -76,6 +88,9 @@ object MatchData {
                     timeTbd = o.optBoolean("time_tbd", false),
                     playerTeams = o.optJSONArray("player_teams")?.let { a ->
                         List(a.length()) { a.getString(it) }
+                    } ?: emptyList(),
+                    playerLeagues = o.optJSONArray("player_leagues")?.let { a ->
+                        List(a.length()) { a.getString(it) }
                     } ?: emptyList()
                 )
             )
@@ -108,7 +123,8 @@ object MatchData {
                     note = r.getOrNull(8)?.ifEmpty { null },
                     category = r.getOrNull(9)?.ifEmpty { "club" } ?: "club",
                     timeTbd = r.getOrNull(10) == "true",
-                    playerTeams = r.getOrNull(11)?.split("|") ?: emptyList()
+                    playerTeams = r.getOrNull(11)?.split("|") ?: emptyList(),
+                    playerLeagues = r.getOrNull(12)?.split("|") ?: emptyList()
                 )
             )
         }

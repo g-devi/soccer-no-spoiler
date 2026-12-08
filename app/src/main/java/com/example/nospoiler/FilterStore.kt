@@ -56,26 +56,33 @@ object FilterStore {
         p.edit().putStringSet(KEY_DISABLED_CATEGORIES, set).apply()
     }
 
-    /** Remember every player/team seen in the data, for the settings list. */
+    data class KnownPlayer(val team: String, val league: String)
+
+    /** Remember every player/team/league seen in the data, for the settings list. */
     fun rememberPlayers(context: Context, schedule: MatchData.Schedule) {
         val known = knownPlayers(context).toMutableMap()
         for (m in schedule.matches) {
             m.japanesePlayers.forEachIndexed { i, name ->
                 val team = m.playerTeams.getOrNull(i) ?: ""
-                if (team.isNotEmpty() || name !in known) known[name] = team
+                val league = m.playerLeagues.getOrNull(i) ?: ""
+                if (team.isNotEmpty() || name !in known) {
+                    known[name] = KnownPlayer(team, league)
+                }
             }
         }
-        val text = known.entries.joinToString("\n") { "${it.key}\t${it.value}" }
+        val text = known.entries.joinToString("\n") {
+            "${it.key}\t${it.value.team}\t${it.value.league}"
+        }
         prefs(context).edit().putString(KEY_KNOWN, text).apply()
     }
 
-    /** name -> current team ("" if unknown). */
-    fun knownPlayers(context: Context): Map<String, String> {
+    /** name -> current team/league ("" if unknown). */
+    fun knownPlayers(context: Context): Map<String, KnownPlayer> {
         val text = prefs(context).getString(KEY_KNOWN, "") ?: ""
         if (text.isEmpty()) return emptyMap()
         return text.lines().filter { it.isNotEmpty() }.associate {
-            val parts = it.split("\t", limit = 2)
-            parts[0] to (parts.getOrNull(1) ?: "")
+            val parts = it.split("\t")
+            parts[0] to KnownPlayer(parts.getOrNull(1) ?: "", parts.getOrNull(2) ?: "")
         }
     }
 }
