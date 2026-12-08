@@ -10,7 +10,7 @@
 週1回の調査 → data/matches.json を書き換えて push
                     ↓
         GitHub Pages（mainブランチのルートを公開）
-                    ↓ 2台のPixelがここを読む
+                    ↓ Android端末がここを読む
         Androidアプリ（本体リスト＋ホーム画面ウィジェット）
 ```
 
@@ -37,9 +37,9 @@
    リポジトリの **Actions** タブ → 最新の実行 → Artifacts から
    `soccer-no-spoiler-debug-apk`（`app-debug.apk`）をダウンロードします。
 
-## Pixelへのインストール（2台とも）
+## Android端末へのインストール
 
-1. APKファイルをPixelに送る（Googleドライブ、USB、Nearby Shareなど）。
+1. APKファイルをAndroid端末に送る（Googleドライブ、USB、Nearby Shareなど）。
 2. ファイルを開いてインストールする。「不明なアプリのインストール」を許可するよう求められたら許可する。
    これはストア外アプリ全般への警告で、このアプリはストア外配布の自作アプリです。
 3. ホーム画面を長押し → ウィジェット → 「ネタバレなし観戦」→「次の試合（ネタバレなし）」を配置する。
