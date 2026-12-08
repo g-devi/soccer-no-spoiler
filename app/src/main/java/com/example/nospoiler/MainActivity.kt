@@ -1,14 +1,12 @@
 package com.example.nospoiler
 
 import android.app.Activity
-import android.content.Context
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.BaseAdapter
 import android.widget.Button
-import android.widget.CheckBox
 import android.widget.ListView
 import android.widget.TextView
 import java.time.LocalDate
@@ -18,25 +16,16 @@ import java.time.format.DateTimeFormatter
 import java.util.Locale
 
 /**
- * Two tabs:
- *  - 今後の試合: kickoff is in the future
- *  - 未視聴: kickoff has passed and the match is not marked 観た
+ * Future matches only: kickoff after the current time.
  * Results are never shown (they do not exist in the data).
  */
 class MainActivity : Activity() {
 
-    private enum class Tab { UPCOMING, UNWATCHED }
-
-    private var tab = Tab.UPCOMING
     private var schedule: MatchData.Schedule? = null
     private var loading = true
 
     private lateinit var listView: ListView
     private lateinit var statusView: TextView
-    private lateinit var upcomingButton: Button
-    private lateinit var unwatchedButton: Button
-
-    private val prefs by lazy { getSharedPreferences("watched", Context.MODE_PRIVATE) }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -44,11 +33,6 @@ class MainActivity : Activity() {
 
         listView = findViewById(R.id.match_list)
         statusView = findViewById(R.id.status)
-        upcomingButton = findViewById(R.id.tab_upcoming)
-        unwatchedButton = findViewById(R.id.tab_unwatched)
-
-        upcomingButton.setOnClickListener { tab = Tab.UPCOMING; render() }
-        unwatchedButton.setOnClickListener { tab = Tab.UNWATCHED; render() }
         findViewById<Button>(R.id.refresh).setOnClickListener { loadData() }
 
         loadData()
@@ -56,7 +40,7 @@ class MainActivity : Activity() {
 
     override fun onResume() {
         super.onResume()
-        render() // re-evaluate 今日/明日 and tab membership
+        render() // re-evaluate 今日/明日 and drop matches that have kicked off
     }
 
     private fun loadData() {
@@ -76,21 +60,12 @@ class MainActivity : Activity() {
         }.start()
     }
 
-    private fun isWatched(id: String): Boolean = prefs.getBoolean(id, false)
-
-    private fun setWatched(id: String, watched: Boolean) {
-        prefs.edit().putBoolean(id, watched).apply()
-    }
-
     private sealed class Row {
         data class Header(val text: String) : Row()
         data class Item(val match: MatchData.Match) : Row()
     }
 
     private fun render() {
-        upcomingButton.isEnabled = tab != Tab.UPCOMING
-        unwatchedButton.isEnabled = tab != Tab.UNWATCHED
-
         val s = schedule
         if (s == null && loading) {
             statusView.text = "読み込み中…"
@@ -103,15 +78,12 @@ class MainActivity : Activity() {
         }
 
         val now = OffsetDateTime.now(ZoneId.of("Asia/Tokyo"))
-        val filtered = when (tab) {
-            Tab.UPCOMING -> s.matches.filter { it.kickoff.isAfter(now) }
-            Tab.UNWATCHED -> s.matches.filter { !it.kickoff.isAfter(now) && !isWatched(it.id) }
-        }
+        val filtered = s.matches.filter { it.kickoff.isAfter(now) }
 
-        statusView.text = when {
-            filtered.isEmpty() && tab == Tab.UPCOMING -> "今後の試合はありません（データ更新日: ${s.generatedAt}）"
-            filtered.isEmpty() -> "未視聴の試合はありません"
-            else -> "データ更新日: ${s.generatedAt}"
+        statusView.text = if (filtered.isEmpty()) {
+            "今後の試合はありません（データ更新日: ${s.generatedAt}）"
+        } else {
+            "データ更新日: ${s.generatedAt}"
         }
 
         val rows = ArrayList<Row>()
@@ -133,7 +105,6 @@ class MainActivity : Activity() {
         return when (date) {
             today -> "今日 $base"
             today.plusDays(1) -> "明日 $base"
-            today.minusDays(1) -> "昨日 $base"
             else -> base
         }
     }
@@ -176,13 +147,6 @@ class MainActivity : Activity() {
                     } else {
                         noteView.visibility = View.VISIBLE
                         noteView.text = m.note
-                    }
-                    val check = v.findViewById<CheckBox>(R.id.match_watched)
-                    check.setOnCheckedChangeListener(null)
-                    check.isChecked = isWatched(m.id)
-                    check.setOnCheckedChangeListener { _, checked ->
-                        setWatched(m.id, checked)
-                        if (tab == Tab.UNWATCHED && checked) render()
                     }
                     v
                 }

@@ -38,7 +38,10 @@ class MatchWidgetProvider : AppWidgetProvider() {
 
                 val fmt = DateTimeFormatter.ofPattern("M/d（E）HH:mm", Locale.JAPANESE)
                 val lines = next.map { m ->
-                    "${m.kickoff.format(fmt)}  ${m.fixture}\n${m.broadcastText}"
+                    val players = m.japanesePlayers.joinToString("・")
+                    val detail = if (players.isEmpty()) m.broadcastText
+                        else "$players｜${m.broadcastText}"
+                    "${m.kickoff.format(fmt)}  ${m.fixture}\n$detail"
                 }
 
                 for (id in appWidgetIds) {

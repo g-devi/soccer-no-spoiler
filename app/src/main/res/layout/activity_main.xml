@@ -6,13 +6,6 @@
     android:padding="12dp">
 
     <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="ネタバレなし観戦"
-        android:textSize="22sp"
-        android:textStyle="bold" />
-
-    <TextView
         android:id="@+id/status"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -24,20 +17,6 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"
         android:orientation="horizontal">
-
-        <Button
-            android:id="@+id/tab_upcoming"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="今後の試合" />
-
-        <Button
-            android:id="@+id/tab_unwatched"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="未視聴" />
 
         <Button
             android:id="@+id/refresh"

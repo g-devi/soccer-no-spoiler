@@ -2,7 +2,5 @@
 <resources>
     <string name="app_name">ネタバレなし観戦</string>
     <string name="widget_name">次の試合（ネタバレなし）</string>
-    <!-- TODO(setup): keep in sync with MatchData.DATA_URL in MatchData.kt.
-         Replace EXAMPLE with the GitHub account name after repo creation. -->
     <string name="data_url">https://g-devi.github.io/soccer-no-spoiler/data/matches.json</string>
 </resources>
