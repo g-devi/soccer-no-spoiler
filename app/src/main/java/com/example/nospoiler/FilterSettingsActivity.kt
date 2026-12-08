@@ -99,7 +99,9 @@ class FilterSettingsActivity : Activity() {
         }
         val leagueOrder = listOf(
             "プレミアリーグ", "ラ・リーガ", "ブンデスリーガ", "セリエA",
-            "リーグ・アン", "エールディヴィジ", "ジュピラー・プロ・リーグ"
+            "リーグ・アン", "エールディヴィジ", "ジュピラー・プロ・リーグ",
+            "イングランド・チャンピオンシップ", "スコティッシュ・プレミアシップ",
+            "プリメイラ・リーガ", "2.ブンデスリーガ"
         )
         val byLeague = known.entries.groupBy { it.value.league.ifEmpty { "その他" } }
         val leagues = byLeague.keys.sortedWith(
@@ -117,7 +119,7 @@ class FilterSettingsActivity : Activity() {
                 ).apply { bottomMargin = 28 }
             }
             box.addView(TextView(this).apply {
-                text = league
+                text = if (league in leagueOrder) league else "$league（UEFA大会のみ）"
                 textSize = 14f
                 setTextColor(getColor(R.color.accent))
                 setTypeface(typeface, android.graphics.Typeface.BOLD)
@@ -150,8 +152,11 @@ class FilterSettingsActivity : Activity() {
             gravity = android.view.Gravity.CENTER_VERTICAL
             addView(android.widget.Button(this@FilterSettingsActivity).apply {
                 text = "←"
-                textSize = 16f
+                textSize = 22f
                 minWidth = 0; minHeight = 0
+                background = null
+                setTextColor(getColor(R.color.accent))
+                setPadding(8, 0, 24, 0)
                 setOnClickListener { finish() }
             })
             addView(TextView(this@FilterSettingsActivity).apply {

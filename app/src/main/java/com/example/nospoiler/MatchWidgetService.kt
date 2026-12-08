@@ -38,6 +38,7 @@ class MatchWidgetService : RemoteViewsService() {
 
         override fun getViewAt(position: Int): RemoteViews {
             val m = matches[position]
+            val now = OffsetDateTime.now(ZoneId.of("Asia/Tokyo"))
             val fmt = DateTimeFormatter.ofPattern("M/d（E）HH:mm", Locale.JAPANESE)
             val dateFmt = DateTimeFormatter.ofPattern("M/d（E）", Locale.JAPANESE)
             val whenText = if (m.timeTbd) "${m.kickoff.format(dateFmt)} 時刻未定"
@@ -49,7 +50,9 @@ class MatchWidgetService : RemoteViewsService() {
             val rowLayout = if (ThemeStore.isDark(context)) R.layout.widget_row_dark
                 else R.layout.widget_row
             return RemoteViews(context.packageName, rowLayout).apply {
-                setTextViewText(R.id.widget_row_title, "$whenText  ${m.fixture}")
+                val soon = !m.timeTbd && m.kickoff.isBefore(now.plusHours(24))
+                setTextViewText(R.id.widget_row_title,
+                    (if (soon) "⚡" else "") + "$whenText  ${m.fixture}")
                 setTextViewText(R.id.widget_row_detail, detail)
                 setOnClickFillInIntent(R.id.widget_row_title, Intent())
             }

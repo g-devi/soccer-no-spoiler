@@ -31,7 +31,10 @@ class SettingsActivity : Activity() {
             orientation = LinearLayout.HORIZONTAL
             gravity = android.view.Gravity.CENTER_VERTICAL
             addView(Button(this@SettingsActivity).apply {
-                text = "←"; textSize = 16f; minWidth = 0; minHeight = 0
+                text = "←"; textSize = 22f; minWidth = 0; minHeight = 0
+                background = null
+                setTextColor(getColor(R.color.accent))
+                setPadding(8, 0, 24, 0)
                 setOnClickListener { finish() }
             })
             addView(TextView(this@SettingsActivity).apply {

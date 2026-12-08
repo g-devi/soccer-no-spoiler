@@ -142,6 +142,10 @@ class MainActivity : Activity() {
                     val timeFmt = DateTimeFormatter.ofPattern("HH:mm")
                     v.findViewById<TextView>(R.id.match_time).text = if (m.timeTbd) "時刻未定" else m.kickoff.format(timeFmt)
                     v.findViewById<TextView>(R.id.match_fixture).text = m.fixture
+                    val soonView = v.findViewById<TextView>(R.id.match_soon)
+                    val within24h = !m.timeTbd &&
+                        m.kickoff.isBefore(OffsetDateTime.now(ZoneId.of("Asia/Tokyo")).plusHours(24))
+                    soonView.visibility = if (within24h) View.VISIBLE else View.GONE
                     v.findViewById<TextView>(R.id.match_competition).text = m.competitionShort
                     val playersView = v.findViewById<TextView>(R.id.match_players)
                     if (m.japanesePlayers.isEmpty()) {
