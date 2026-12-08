@@ -1,0 +1,18 @@
+# Gradle / Android
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# APK / bundles (built by CI)
+*.apk
+*.aab
+
+# OS / editor
+.DS_Store
+*.swp
