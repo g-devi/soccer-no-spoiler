@@ -75,3 +75,7 @@
 - Compose不使用（クラシックView）、サードパーティ依存なし（フレームワーク＋Kotlin標準ライブラリのみ）
 - Gradle Wrapperは同梱せず、CIでは `gradle/actions/setup-gradle` でGradle 8.9を使う。
   ローカルでビルドする場合はJDK 17とGradle 8.9を用意して `gradle assembleDebug`。
+
+## アイコン
+
+UIアイコンは [Material Symbols](https://fonts.google.com/icons) から取得して使う。

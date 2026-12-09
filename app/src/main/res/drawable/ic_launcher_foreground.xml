@@ -3,29 +3,26 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- calendar outline -->
     <path
         android:fillColor="#81C784"
-        android:pathData="M34.6,28.4h38.800000000000004a6.5,6.5 0 0 1 6.5,6.5v34.50000000000001a6.5,6.5 0 0 1 -6.5,6.5h-38.800000000000004a6.5,6.5 0 0 1 -6.5,-6.5v-34.50000000000001a6.5,6.5 0 0 1 6.5,-6.5Z" />
+        android:pathData="M34.6,28.4h38.8a6.5,6.5 0,0 1,6.5 6.5v34.5a6.5,6.5 0,0 1,-6.5 6.5h-38.8a6.5,6.5 0,0 1,-6.5 -6.5v-34.5a6.5,6.5 0,0 1,6.5 -6.5Z" />
     <path
         android:fillColor="#1B3A24"
-        android:pathData="M31.7,32.0h44.599999999999994v40.3h-44.599999999999994Z" />
-    <!-- header divider -->
+        android:pathData="M31.7,32h44.6v40.3h-44.6Z" />
     <path
         android:fillColor="#81C784"
-        android:pathData="M28.1,39.6h51.800000000000004v3.6h-51.800000000000004Z" />
-    <!-- ball -->
+        android:pathData="M28.1,39.6h51.8v3.6h-51.8Z" />
     <path
         android:fillColor="#81C784"
-        android:pathData="M54.0,46.4a12.2,12.2 0 1 0 0.01,0Z" />
+        android:pathData="M54,46.4m-12.2,0a12.2,12.2 0,1 1,24.4 0a12.2,12.2 0,1 1,-24.4 0" />
     <path
         android:fillColor="#1B3A24"
-        android:pathData="M54.0,48.6a10.1,10.1 0 1 0 0.01,0Z" />
+        android:pathData="M54,48.6m-10.1,0a10.1,10.1 0,1 1,20.2 0a10.1,10.1 0,1 1,-20.2 0" />
     <path
         android:fillColor="#81C784"
-        android:pathData="M54.0,52.9L59.5,56.8L57.4,63.3L50.6,63.3L48.5,56.8Z" />
+        android:pathData="M54,52.9L59.5,56.8L57.4,63.3L50.6,63.3L48.5,56.8Z" />
     <path
         android:strokeColor="#81C784"
         android:strokeWidth="2.2"
-        android:pathData="M54.0,46.4L54.0,52.9M65.5,55.0L59.5,56.8M61.2,68.7L57.4,63.3M46.8,68.7L50.6,63.3M42.5,55.0L48.5,56.8" />
+        android:pathData="M54,46.4L54,52.9M65.5,55.4L59.5,56.8M61.2,69.1L57.4,63.3M46.8,69.1L50.6,63.3M42.5,55.4L48.5,56.8" />
 </vector>
