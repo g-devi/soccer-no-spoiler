@@ -29,7 +29,7 @@ class ThemeSettingsActivity : Activity() {
         root.addView(LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
             gravity = android.view.Gravity.CENTER_VERTICAL
-            addView(android.widget.android.widget.ImageButton(this@ThemeSettingsActivity).apply {
+            addView(android.widget.ImageButton(this@ThemeSettingsActivity).apply {
                 setImageResource(R.drawable.ic_arrow_back)
                 background = null
                 setPadding(12, 12, 24, 12)
