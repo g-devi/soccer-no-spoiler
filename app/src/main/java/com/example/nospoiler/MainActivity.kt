@@ -27,14 +27,30 @@ class MainActivity : Activity() {
     private lateinit var listView: ListView
     private lateinit var statusView: TextView
 
+    override fun attachBaseContext(newBase: android.content.Context) {
+        super.attachBaseContext(ThemeStore.wrap(newBase))
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
+        ThemeStore.apply(this)
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
         listView = findViewById(R.id.match_list)
         statusView = findViewById(R.id.status)
         findViewById<Button>(R.id.refresh).setOnClickListener { loadData() }
+        findViewById<Button>(R.id.settings).setOnClickListener {
+            startActivity(android.content.Intent(this, SettingsActivity::class.java))
+        }
 
+        listView.setOnItemClickListener { _, _, position, _ ->
+            val adapter = listView.adapter as? MatchRowAdapter ?: return@setOnItemClickListener
+            val row = adapter.getItem(position)
+            if (row is MatchRow.Item) {
+                startActivity(android.content.Intent(this, MatchDetailActivity::class.java)
+                    .putExtra("match_id", row.match.id))
+            }
+        }
         loadData()
     }
 
@@ -54,15 +70,11 @@ class MainActivity : Activity() {
             }
             runOnUiThread {
                 schedule = result
+                result?.let { FilterStore.rememberPlayers(this, it) }
                 loading = false
                 render()
             }
         }.start()
-    }
-
-    private sealed class Row {
-        data class Header(val text: String) : Row()
-        data class Item(val match: MatchData.Match) : Row()
     }
 
     private fun render() {
@@ -78,79 +90,16 @@ class MainActivity : Activity() {
         }
 
         val now = OffsetDateTime.now(ZoneId.of("Asia/Tokyo"))
-        val filtered = s.matches.filter { it.kickoff.isAfter(now) }
+        val filtered = s.matches.filter { it.kickoff.isAfter(now) && FilterStore.isVisible(this, it) }
 
+        val updated = s.generatedAt.replace("T", " ").take(16)
         statusView.text = if (filtered.isEmpty()) {
-            "今後の試合はありません（データ更新日: ${s.generatedAt}）"
+            "今後の試合はありません（更新: $updated）"
         } else {
-            "データ更新日: ${s.generatedAt}"
+            "更新: $updated"
         }
 
-        val rows = ArrayList<Row>()
-        var currentDate: LocalDate? = null
-        for (m in filtered) {
-            val date = m.kickoff.toLocalDate()
-            if (date != currentDate) {
-                currentDate = date
-                rows.add(Row.Header(dateHeader(date, now.toLocalDate())))
-            }
-            rows.add(Row.Item(m))
-        }
-        listView.adapter = RowAdapter(rows)
+        listView.adapter = MatchRowAdapter(MatchRows.build(filtered))
     }
 
-    private fun dateHeader(date: LocalDate, today: LocalDate): String {
-        val fmt = DateTimeFormatter.ofPattern("M月d日（E）", Locale.JAPANESE)
-        val base = date.format(fmt)
-        return when (date) {
-            today -> "今日 $base"
-            today.plusDays(1) -> "明日 $base"
-            else -> base
-        }
-    }
-
-    private inner class RowAdapter(private val rows: List<Row>) : BaseAdapter() {
-        override fun getCount(): Int = rows.size
-        override fun getItem(position: Int): Row = rows[position]
-        override fun getItemId(position: Int): Long = position.toLong()
-        override fun getViewTypeCount(): Int = 2
-        override fun getItemViewType(position: Int): Int =
-            if (rows[position] is Row.Header) 0 else 1
-        override fun isEnabled(position: Int): Boolean = rows[position] is Row.Item
-
-        override fun getView(position: Int, convertView: View?, parent: ViewGroup): View {
-            val inflater = LayoutInflater.from(parent.context)
-            return when (val row = rows[position]) {
-                is Row.Header -> {
-                    val v = convertView ?: inflater.inflate(R.layout.row_header, parent, false)
-                    v.findViewById<TextView>(R.id.header_text).text = row.text
-                    v
-                }
-                is Row.Item -> {
-                    val v = convertView ?: inflater.inflate(R.layout.row_match, parent, false)
-                    val m = row.match
-                    val timeFmt = DateTimeFormatter.ofPattern("HH:mm")
-                    v.findViewById<TextView>(R.id.match_time).text = m.kickoff.format(timeFmt)
-                    v.findViewById<TextView>(R.id.match_fixture).text = m.fixture
-                    v.findViewById<TextView>(R.id.match_competition).text = m.competition
-                    val playersView = v.findViewById<TextView>(R.id.match_players)
-                    if (m.japanesePlayers.isEmpty()) {
-                        playersView.visibility = View.GONE
-                    } else {
-                        playersView.visibility = View.VISIBLE
-                        playersView.text = m.japanesePlayers.joinToString("、")
-                    }
-                    v.findViewById<TextView>(R.id.match_broadcast).text = "📺 " + m.broadcastText
-                    val noteView = v.findViewById<TextView>(R.id.match_note)
-                    if (m.note.isNullOrEmpty()) {
-                        noteView.visibility = View.GONE
-                    } else {
-                        noteView.visibility = View.VISIBLE
-                        noteView.text = m.note
-                    }
-                    v
-                }
-            }
-        }
-    }
 }
