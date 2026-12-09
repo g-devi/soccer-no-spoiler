@@ -63,6 +63,7 @@ class MatchWidgetProvider : AppWidgetProvider() {
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
         )
         views.setPendingIntentTemplate(R.id.widget_list, openIntent)
+        views.setOnClickPendingIntent(R.id.widget_header, openIntent)
 
         val refreshIntent = PendingIntent.getBroadcast(
             context, 1,

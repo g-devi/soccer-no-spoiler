@@ -6,6 +6,7 @@ import android.os.Bundle
 import android.widget.Button
 import android.widget.LinearLayout
 import android.widget.TextView
+import android.widget.Toast
 
 /** Settings hub: links to each settings screen. */
 class SettingsActivity : Activity() {
@@ -60,5 +61,31 @@ class SettingsActivity : Activity() {
         }
         item("フィルタ設定", FilterSettingsActivity::class.java)
         item("表示テーマ", ThemeSettingsActivity::class.java)
+        // Pin the home-screen widget: shows the launcher's
+        // add-widget sheet (half modal) when supported.
+        root.addView(Button(this).apply {
+            text = "ウィジェットをホーム画面に追加"
+            textSize = 15f
+            gravity = android.view.Gravity.START or android.view.Gravity.CENTER_VERTICAL
+            layoutParams = LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT,
+                LinearLayout.LayoutParams.WRAP_CONTENT
+            ).apply { topMargin = 28 }
+            setOnClickListener { requestPinWidget() }
+        })
+    }
+
+    private fun requestPinWidget() {
+        val manager = android.appwidget.AppWidgetManager.getInstance(this)
+        val provider = android.content.ComponentName(this, MatchWidgetProvider::class.java)
+        val ok = manager.isRequestPinAppWidgetSupported &&
+            manager.requestPinAppWidget(provider, null, null)
+        if (!ok) {
+            Toast.makeText(
+                this,
+                "このランチャーでは自動追加に対応していません。ホーム画面の長押しからウィジェットを追加してください",
+                Toast.LENGTH_LONG
+            ).show()
+        }
     }
 }

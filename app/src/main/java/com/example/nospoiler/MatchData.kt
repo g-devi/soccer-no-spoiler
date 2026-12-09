@@ -37,7 +37,9 @@ object MatchData {
         val category: String = "club", // club | japan | japan_u
         val timeTbd: Boolean = false,
         val playerTeams: List<String> = emptyList(),
-        val playerLeagues: List<String> = emptyList()
+        val playerLeagues: List<String> = emptyList(),
+        val venue: String? = null,
+        val commentary: String? = null
     ) {
         val fixture: String get() = "$home vs $away"
 
@@ -53,6 +55,7 @@ object MatchData {
             "スコティッシュ・プレミアシップ" -> "スコットランド"
             "プリメイラ・リーガ" -> "ポルトガル"
             "2.ブンデスリーガ" -> "ドイツ2部"
+            "J1リーグ" -> "J1"
             else -> competition
         }
         val broadcastText: String
@@ -95,7 +98,9 @@ object MatchData {
                     } ?: emptyList(),
                     playerLeagues = o.optJSONArray("player_leagues")?.let { a ->
                         List(a.length()) { a.getString(it) }
-                    } ?: emptyList()
+                    } ?: emptyList(),
+                    venue = o.optString("venue").ifEmpty { null },
+                    commentary = o.optString("commentary").ifEmpty { null }
                 )
             )
         }
@@ -128,7 +133,9 @@ object MatchData {
                     category = r.getOrNull(9)?.ifEmpty { "club" } ?: "club",
                     timeTbd = r.getOrNull(10) == "true",
                     playerTeams = r.getOrNull(11)?.split("|") ?: emptyList(),
-                    playerLeagues = r.getOrNull(12)?.split("|") ?: emptyList()
+                    playerLeagues = r.getOrNull(12)?.split("|") ?: emptyList(),
+                    venue = r.getOrNull(13)?.ifEmpty { null },
+                    commentary = r.getOrNull(14)?.ifEmpty { null }
                 )
             )
         }

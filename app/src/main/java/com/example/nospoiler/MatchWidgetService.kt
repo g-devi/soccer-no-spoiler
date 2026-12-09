@@ -44,9 +44,8 @@ class MatchWidgetService : RemoteViewsService() {
             val whenText = if (m.timeTbd) "${m.kickoff.format(dateFmt)} 時刻未定"
                 else m.kickoff.format(fmt)
             val players = m.japanesePlayers.joinToString("・")
-            val detail = if (players.isEmpty())
-                "${m.competitionShort}｜${m.broadcastText}"
-            else "${m.competitionShort}｜$players｜${m.broadcastText}"
+            val detail = if (players.isEmpty()) m.broadcastText
+            else "$players｜${m.broadcastText}"
             val rowLayout = if (ThemeStore.isDark(context)) R.layout.widget_row_dark
                 else R.layout.widget_row
             return RemoteViews(context.packageName, rowLayout).apply {
@@ -54,6 +53,13 @@ class MatchWidgetService : RemoteViewsService() {
                 setTextViewText(R.id.widget_row_title,
                     (if (soon) "⚡" else "") + "$whenText  ${m.fixture}")
                 setTextViewText(R.id.widget_row_detail, detail)
+                setTextViewText(R.id.widget_badge_home, TeamBadge.labelFor(m.home))
+                setInt(R.id.widget_badge_home, "setBackgroundColor", TeamBadge.colorFor(m.home))
+                setTextViewText(R.id.widget_badge_away, TeamBadge.labelFor(m.away))
+                setInt(R.id.widget_badge_away, "setBackgroundColor", TeamBadge.colorFor(m.away))
+                setTextViewText(R.id.widget_competition, m.competitionShort)
+                setInt(R.id.widget_competition, "setBackgroundColor",
+                    TeamBadge.competitionColorFor(m.competitionShort))
                 setOnClickFillInIntent(R.id.widget_row_title, Intent())
             }
         }

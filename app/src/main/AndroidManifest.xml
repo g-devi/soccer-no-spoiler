@@ -32,6 +32,14 @@
             android:name=".ThemeSettingsActivity"
             android:exported="false" />
 
+        <activity
+            android:name=".MatchDetailActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".SearchActivity"
+            android:exported="false" />
+
         <service
             android:name=".MatchWidgetService"
             android:exported="false"

@@ -101,7 +101,7 @@ class FilterSettingsActivity : Activity() {
             "プレミアリーグ", "ラ・リーガ", "ブンデスリーガ", "セリエA",
             "リーグ・アン", "エールディヴィジ", "ジュピラー・プロ・リーグ",
             "イングランド・チャンピオンシップ", "スコティッシュ・プレミアシップ",
-            "プリメイラ・リーガ", "2.ブンデスリーガ"
+            "プリメイラ・リーガ", "2.ブンデスリーガ", "J1リーグ"
         )
         val byLeague = known.entries.groupBy { it.value.league.ifEmpty { "その他" } }
         val leagues = byLeague.keys.sortedWith(
