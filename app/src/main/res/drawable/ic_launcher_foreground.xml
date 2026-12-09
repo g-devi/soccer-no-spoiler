@@ -1,29 +1,31 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Simple soccer-ball-ish vector: white circle with dark pentagon patches. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+    <!-- calendar outline -->
     <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M54,14 a40,40 0 1,0 0.001,0 Z" />
+        android:fillColor="#81C784"
+        android:pathData="M34.6,28.4h38.800000000000004a6.5,6.5 0 0 1 6.5,6.5v34.50000000000001a6.5,6.5 0 0 1 -6.5,6.5h-38.800000000000004a6.5,6.5 0 0 1 -6.5,-6.5v-34.50000000000001a6.5,6.5 0 0 1 6.5,-6.5Z" />
     <path
-        android:fillColor="#1B5E20"
-        android:pathData="M54,38 L69,49 L63,67 L45,67 L39,49 Z" />
+        android:fillColor="#1B3A24"
+        android:pathData="M31.7,32.0h44.599999999999994v40.3h-44.599999999999994Z" />
+    <!-- header divider -->
     <path
-        android:fillColor="#1B5E20"
-        android:pathData="M54,14 L60,26 L48,26 Z" />
+        android:fillColor="#81C784"
+        android:pathData="M28.1,39.6h51.800000000000004v3.6h-51.800000000000004Z" />
+    <!-- ball -->
     <path
-        android:fillColor="#1B5E20"
-        android:pathData="M20,44 L33,47 L29,59 L17,55 Z" />
+        android:fillColor="#81C784"
+        android:pathData="M54.0,46.4a12.2,12.2 0 1 0 0.01,0Z" />
     <path
-        android:fillColor="#1B5E20"
-        android:pathData="M88,44 L91,55 L79,59 L75,47 Z" />
+        android:fillColor="#1B3A24"
+        android:pathData="M54.0,48.6a10.1,10.1 0 1 0 0.01,0Z" />
     <path
-        android:fillColor="#1B5E20"
-        android:pathData="M36,86 L45,76 L54,84 L46,94 Z" />
+        android:fillColor="#81C784"
+        android:pathData="M54.0,52.9L59.5,56.8L57.4,63.3L50.6,63.3L48.5,56.8Z" />
     <path
-        android:fillColor="#1B5E20"
-        android:pathData="M72,86 L62,94 L54,84 L63,76 Z" />
+        android:strokeColor="#81C784"
+        android:strokeWidth="2.2"
+        android:pathData="M54.0,46.4L54.0,52.9M65.5,55.0L59.5,56.8M61.2,68.7L57.4,63.3M46.8,68.7L50.6,63.3M42.5,55.0L48.5,56.8" />
 </vector>

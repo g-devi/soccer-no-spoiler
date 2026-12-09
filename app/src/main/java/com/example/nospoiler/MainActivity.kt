@@ -38,8 +38,8 @@ class MainActivity : Activity() {
 
         listView = findViewById(R.id.match_list)
         statusView = findViewById(R.id.status)
-        findViewById<Button>(R.id.refresh).setOnClickListener { loadData() }
-        findViewById<Button>(R.id.settings).setOnClickListener {
+        findViewById<android.widget.ImageButton>(R.id.refresh).setOnClickListener { loadData() }
+        findViewById<android.widget.ImageButton>(R.id.settings).setOnClickListener {
             startActivity(android.content.Intent(this, SettingsActivity::class.java))
         }
 

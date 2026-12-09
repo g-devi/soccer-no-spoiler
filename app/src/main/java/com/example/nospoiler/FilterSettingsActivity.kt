@@ -150,13 +150,10 @@ class FilterSettingsActivity : Activity() {
         return LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
             gravity = android.view.Gravity.CENTER_VERTICAL
-            addView(android.widget.Button(this@FilterSettingsActivity).apply {
-                text = "←"
-                textSize = 22f
-                minWidth = 0; minHeight = 0
+            addView(android.widget.ImageButton(this@FilterSettingsActivity).apply {
+                setImageResource(R.drawable.ic_arrow_back)
                 background = null
-                setTextColor(getColor(R.color.accent))
-                setPadding(0, 0, 12, 0)
+                setPadding(12, 12, 24, 12)
                 setOnClickListener { finish() }
             })
             addView(TextView(this@FilterSettingsActivity).apply {
@@ -164,7 +161,7 @@ class FilterSettingsActivity : Activity() {
                 textSize = 17f
                 setTextColor(getColor(R.color.text_primary))
                 setTypeface(typeface, android.graphics.Typeface.BOLD)
-                setPadding(24, 0, 0, 0)
+                setPadding(8, 0, 0, 0)
             })
         }
     }

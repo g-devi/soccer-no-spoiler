@@ -84,6 +84,11 @@ object TeamBadge {
         "ドイツ2部" to "#8A1538", "J1" to "#E60012", "天皇杯" to "#7B1FA2"
     )
 
+    /** Short fixture name vs formal player-team name (e.g. PSV vs
+     *  PSVアイントホーフェン): match by containment either way. */
+    fun isTracked(team: String, playerTeams: List<String>): Boolean =
+        playerTeams.any { it == team || it.contains(team) || team.contains(it) }
+
     fun colorFor(team: String): Int =
         Color.parseColor(KNOWN[team]?.first ?: fallbackColor(team))
 
@@ -117,12 +122,12 @@ object TeamBadge {
      * together naturally instead of squeezing each other.
      */
     fun fixtureText(context: Context, home: String, away: String,
-                    trackedTeams: Set<String> = emptySet()): CharSequence {
+                    playerTeams: List<String> = emptyList()): CharSequence {
         val sb = SpannableStringBuilder()
         fun badge(team: String) {
             val start = sb.length
             sb.append("○")
-            val size = (26 * context.resources.displayMetrics.density).toInt()
+            val size = (22 * context.resources.displayMetrics.density).toInt()
             val bmp = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888)
             val canvas = Canvas(bmp)
             val paint = Paint(Paint.ANTI_ALIAS_FLAG)
@@ -144,7 +149,7 @@ object TeamBadge {
         fun name(team: String) {
             val start = sb.length
             sb.append(team)
-            if (team in trackedTeams) {
+            if (isTracked(team, playerTeams)) {
                 sb.setSpan(StyleSpan(Typeface.BOLD), start, sb.length,
                     Spannable.SPAN_EXCLUSIVE_EXCLUSIVE)
             }
@@ -156,7 +161,7 @@ object TeamBadge {
 
     /** Circular badge bitmap (for widget RemoteViews). */
     fun badgeBitmap(context: Context, team: String): Bitmap {
-        val size = (24 * context.resources.displayMetrics.density).toInt()
+        val size = (20 * context.resources.displayMetrics.density).toInt()
         val bmp = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888)
         val canvas = Canvas(bmp)
         val paint = Paint(Paint.ANTI_ALIAS_FLAG)

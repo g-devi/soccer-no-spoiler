@@ -49,25 +49,24 @@ class MatchDetailActivity : Activity() {
         root.addView(LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
             gravity = android.view.Gravity.CENTER_VERTICAL
-            addView(Button(this@MatchDetailActivity).apply {
-                text = "←"; textSize = 22f; minWidth = 0; minHeight = 0
+            addView(android.widget.ImageButton(this@MatchDetailActivity).apply {
+                setImageResource(R.drawable.ic_arrow_back)
                 background = null
-                setTextColor(getColor(R.color.accent))
-                setPadding(0, 0, 12, 0)
+                setPadding(12, 12, 24, 12)
                 setOnClickListener { finish() }
             })
             addView(TextView(this@MatchDetailActivity).apply {
                 text = "試合詳細"; textSize = 17f
                 setTextColor(getColor(R.color.text_primary))
                 setTypeface(typeface, android.graphics.Typeface.BOLD)
-                setPadding(24, 0, 0, 0)
+                setPadding(8, 0, 0, 0)
                 layoutParams = LinearLayout.LayoutParams(0,
                     LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
             })
-            addView(Button(this@MatchDetailActivity).apply {
-                text = "🔄"; textSize = 16f; minWidth = 0; minHeight = 0
+            addView(android.widget.ImageButton(this@MatchDetailActivity).apply {
+                setImageResource(R.drawable.ic_refresh)
                 background = null
-                setPadding(28, 20, 28, 20)
+                setPadding(24, 16, 24, 16)
                 setOnClickListener {
                     // Re-read the latest published data (venue/commentary may
                     // have been filled in since the list was loaded).
@@ -91,7 +90,7 @@ class MatchDetailActivity : Activity() {
                     return@runOnUiThread
                 }
                 root.addView(TextView(this).apply {
-                    text = TeamBadge.fixtureText(this@MatchDetailActivity, m.home, m.away, m.playerTeams.toSet())
+                    text = TeamBadge.fixtureText(this@MatchDetailActivity, m.home, m.away, m.playerTeams)
                     textSize = 17f
                     setTextColor(getColor(R.color.text_primary))
                     setLineSpacing(0f, 1.25f)
@@ -129,19 +128,35 @@ class MatchDetailActivity : Activity() {
                 root.addView(text("検索", 15f, bold = true))
                 // Only offer searches that exist in the filter
                 // (teams with tracked players, and the players themselves).
-                val knownTeams = schedule?.matches
-                    ?.flatMap { it.playerTeams }?.toSet() ?: emptySet()
-                val queries = listOf(m.home, m.away).filter { it in knownTeams } +
-                    playerNames
+                val queries = listOf(m.home, m.away)
+                    .filter { TeamBadge.isTracked(it, m.playerTeams) }
                 for (q in queries.distinct()) {
-                    root.addView(Button(this).apply {
-                        text = "「$q」の今後の試合"
-                        textSize = 14f
-                        gravity = android.view.Gravity.START or android.view.Gravity.CENTER_VERTICAL
+                    root.addView(LinearLayout(this).apply {
+                        orientation = LinearLayout.HORIZONTAL
+                        gravity = android.view.Gravity.CENTER_VERTICAL
+                        setBackgroundResource(R.drawable.bg_search_row)
+                        setPadding(32, 28, 32, 28)
                         layoutParams = LinearLayout.LayoutParams(
                             LinearLayout.LayoutParams.MATCH_PARENT,
                             LinearLayout.LayoutParams.WRAP_CONTENT
                         ).apply { topMargin = 14 }
+                        addView(android.widget.ImageView(this@MatchDetailActivity).apply {
+                            setImageBitmap(TeamBadge.badgeBitmap(this@MatchDetailActivity, q))
+                        })
+                        addView(TextView(this@MatchDetailActivity).apply {
+                            text = q
+                            textSize = 15f
+                            setTypeface(typeface, android.graphics.Typeface.BOLD)
+                            setTextColor(getColor(R.color.text_primary))
+                            setPadding(24, 0, 0, 0)
+                            layoutParams = LinearLayout.LayoutParams(
+                                0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
+                        })
+                        addView(TextView(this@MatchDetailActivity).apply {
+                            text = "今後の試合  ›"
+                            textSize = 13f
+                            setTextColor(getColor(R.color.text_secondary))
+                        })
                         setOnClickListener {
                             startActivity(Intent(this@MatchDetailActivity, SearchActivity::class.java)
                                 .putExtra("query", q))

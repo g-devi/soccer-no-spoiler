@@ -23,7 +23,7 @@
             android:textColor="@color/text_secondary"
             android:textSize="12sp" />
 
-        <Button
+        <ImageButton
             android:id="@+id/refresh"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -34,10 +34,9 @@
             android:paddingRight="14dp"
             android:paddingTop="10dp"
             android:paddingBottom="10dp"
-            android:text="🔄"
-            android:textSize="16sp" />
+            android:src="@drawable/ic_refresh" />
 
-        <Button
+        <ImageButton
             android:id="@+id/settings"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -49,8 +48,7 @@
             android:paddingRight="14dp"
             android:paddingTop="10dp"
             android:paddingBottom="10dp"
-            android:text="⚙️"
-            android:textSize="16sp" />
+            android:src="@drawable/ic_settings" />
     </LinearLayout>
 
     <ListView

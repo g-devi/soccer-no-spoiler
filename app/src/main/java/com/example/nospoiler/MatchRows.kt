@@ -69,7 +69,7 @@ class MatchRowAdapter(private val rows: List<MatchRow>) : BaseAdapter() {
                 v.findViewById<TextView>(R.id.match_time).text =
                     if (m.timeTbd) "時刻未定" else m.kickoff.format(timeFmt)
                 v.findViewById<TextView>(R.id.match_fixture).text =
-                    TeamBadge.fixtureText(v.context, m.home, m.away, m.playerTeams.toSet())
+                    TeamBadge.fixtureText(v.context, m.home, m.away, m.playerTeams)
                 val soonView = v.findViewById<TextView>(R.id.match_soon)
                 val within24h = !m.timeTbd &&
                     m.kickoff.isBefore(OffsetDateTime.now(ZoneId.of("Asia/Tokyo")).plusHours(24))

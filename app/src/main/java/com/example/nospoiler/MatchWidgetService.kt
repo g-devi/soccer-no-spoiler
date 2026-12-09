@@ -56,7 +56,7 @@ class MatchWidgetService : RemoteViewsService() {
                 fun teamName(team: String) {
                     val start = title.length
                     title.append(team)
-                    if (team in m.playerTeams) {
+                    if (TeamBadge.isTracked(team, m.playerTeams)) {
                         title.setSpan(
                             android.text.style.StyleSpan(android.graphics.Typeface.BOLD),
                             start, title.length,

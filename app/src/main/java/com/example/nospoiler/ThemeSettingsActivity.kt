@@ -29,11 +29,10 @@ class ThemeSettingsActivity : Activity() {
         root.addView(LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
             gravity = android.view.Gravity.CENTER_VERTICAL
-            addView(android.widget.Button(this@ThemeSettingsActivity).apply {
-                text = "←"; textSize = 22f; minWidth = 0; minHeight = 0
+            addView(android.widget.android.widget.ImageButton(this@ThemeSettingsActivity).apply {
+                setImageResource(R.drawable.ic_arrow_back)
                 background = null
-                setTextColor(getColor(R.color.accent))
-                setPadding(0, 0, 12, 0)
+                setPadding(12, 12, 24, 12)
                 setOnClickListener { finish() }
             })
             addView(TextView(this@ThemeSettingsActivity).apply {
