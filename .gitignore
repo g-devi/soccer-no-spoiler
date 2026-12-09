@@ -16,3 +16,7 @@ captures/
 # OS / editor
 .DS_Store
 *.swp
+
+# Signing (never commit)
+signing/
+*.keystore

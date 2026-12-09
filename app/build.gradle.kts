@@ -15,6 +15,23 @@ android {
         versionName = "0.1.0"
     }
 
+    // Stable signing key from CI secrets (env vars), so updates install
+    // over the previous version. Falls back to the default debug key
+    // when the env vars are absent (local builds).
+    signingConfigs {
+        getByName("debug") {
+            val ksPath = System.getenv("KEYSTORE_PATH")
+            if (!ksPath.isNullOrEmpty()) {
+                storeFile = file(ksPath)
+                storePassword = System.getenv("KEYSTORE_PASSWORD")
+                keyAlias = System.getenv("KEY_ALIAS") ?: "androiddebugkey"
+                keyPassword = System.getenv("KEY_PASSWORD")
+                    ?: System.getenv("KEYSTORE_PASSWORD")
+                storeType = "PKCS12"
+            }
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = false
