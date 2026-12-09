@@ -24,10 +24,10 @@ class MatchDetailActivity : Activity() {
 
         val root = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            setPadding(56, 36, 56, 56)
+            setPadding(36, 36, 36, 56)
             setBackgroundColor(getColor(R.color.bg))
         }
-        val scroll = ScrollView(this).apply { addView(root) }
+        val scroll = ScrollView(this).apply { addView(root); setBackgroundColor(getColor(R.color.bg)) }
         setContentView(scroll)
         scroll.setOnApplyWindowInsetsListener { v, insets ->
             val top = insets.getInsets(android.view.WindowInsets.Type.statusBars()).top
@@ -53,11 +53,21 @@ class MatchDetailActivity : Activity() {
                 text = "←"; textSize = 22f; minWidth = 0; minHeight = 0
                 background = null
                 setTextColor(getColor(R.color.accent))
-                setPadding(8, 0, 24, 0)
+                setPadding(0, 0, 12, 0)
                 setOnClickListener { finish() }
             })
+            addView(TextView(this@MatchDetailActivity).apply {
+                text = "試合詳細"; textSize = 17f
+                setTextColor(getColor(R.color.text_primary))
+                setTypeface(typeface, android.graphics.Typeface.BOLD)
+                setPadding(24, 0, 0, 0)
+                layoutParams = LinearLayout.LayoutParams(0,
+                    LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
+            })
             addView(Button(this@MatchDetailActivity).apply {
-                text = "更新"; textSize = 13f; minWidth = 0; minHeight = 0
+                text = "🔄"; textSize = 16f; minWidth = 0; minHeight = 0
+                background = null
+                setPadding(28, 20, 28, 20)
                 setOnClickListener {
                     // Re-read the latest published data (venue/commentary may
                     // have been filled in since the list was loaded).
@@ -65,12 +75,6 @@ class MatchDetailActivity : Activity() {
                         .putExtra("match_id", matchId))
                     finish()
                 }
-            })
-            addView(TextView(this@MatchDetailActivity).apply {
-                text = "試合詳細"; textSize = 17f
-                setTextColor(getColor(R.color.text_primary))
-                setTypeface(typeface, android.graphics.Typeface.BOLD)
-                setPadding(24, 0, 0, 0)
             })
         })
 
@@ -86,29 +90,15 @@ class MatchDetailActivity : Activity() {
                     root.addView(text("試合が見つかりませんでした", 15f))
                     return@runOnUiThread
                 }
-                // Fixture with badges
-                root.addView(LinearLayout(this).apply {
-                    orientation = LinearLayout.HORIZONTAL
-                    gravity = android.view.Gravity.CENTER_VERTICAL
+                root.addView(TextView(this).apply {
+                    text = TeamBadge.fixtureText(this@MatchDetailActivity, m.home, m.away, m.playerTeams.toSet())
+                    textSize = 17f
+                    setTextColor(getColor(R.color.text_primary))
+                    setLineSpacing(0f, 1.25f)
                     layoutParams = LinearLayout.LayoutParams(
                         LinearLayout.LayoutParams.MATCH_PARENT,
                         LinearLayout.LayoutParams.WRAP_CONTENT
                     ).apply { topMargin = 28 }
-                    fun badge(team: String) = TextView(this@MatchDetailActivity).apply {
-                        width = 84; height = 84; gravity = android.view.Gravity.CENTER
-                        textSize = 11f
-                        setTypeface(typeface, android.graphics.Typeface.BOLD)
-                        TeamBadge.applyBadge(this, team)
-                    }
-                    fun name(t: String) = TextView(this@MatchDetailActivity).apply {
-                        text = t; textSize = 17f
-                        setTextColor(getColor(R.color.text_primary))
-                        setTypeface(typeface, android.graphics.Typeface.BOLD)
-                        setPadding(16, 0, 16, 0)
-                    }
-                    addView(badge(m.home)); addView(name(m.home))
-                    addView(name("vs"))
-                    addView(badge(m.away)); addView(name(m.away))
                 })
 
                 val fmt = DateTimeFormatter.ofPattern("M月d日（E）HH:mm", Locale.JAPANESE)
@@ -131,12 +121,18 @@ class MatchDetailActivity : Activity() {
                 root.addView(text("📺 ${m.broadcastText}", 15f))
                 if (!m.venue.isNullOrEmpty()) root.addView(text("🏟 ${m.venue}", 15f))
                 if (!m.commentary.isNullOrEmpty()) root.addView(text("🎙 ${m.commentary}", 15f))
-                if (m.japanesePlayers.isNotEmpty())
-                    root.addView(text(m.japanesePlayers.joinToString("、"), 15f))
+                val playerNames = m.japanesePlayers.filter { it != m.home && it != m.away }
+                if (playerNames.isNotEmpty())
+                    root.addView(text(playerNames.joinToString("、"), 15f))
                 if (!m.note.isNullOrEmpty()) root.addView(text(m.note, 14f, secondary = true))
 
                 root.addView(text("検索", 15f, bold = true))
-                val queries = listOf(m.home, m.away) + m.japanesePlayers
+                // Only offer searches that exist in the filter
+                // (teams with tracked players, and the players themselves).
+                val knownTeams = schedule?.matches
+                    ?.flatMap { it.playerTeams }?.toSet() ?: emptySet()
+                val queries = listOf(m.home, m.away).filter { it in knownTeams } +
+                    playerNames
                 for (q in queries.distinct()) {
                     root.addView(Button(this).apply {
                         text = "「$q」の今後の試合"

@@ -24,7 +24,8 @@
       "player_leagues": [
         "エールディヴィジ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-09T04:45+09:00-ブラックバーン-ノリッジ",
@@ -52,7 +53,7 @@
         "イングランド・チャンピオンシップ"
       ],
       "venue": "イーウッド・パーク",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-09T04:45+09:00-QPR-ウルヴァーハンプトン",
@@ -77,7 +78,7 @@
         "イングランド・チャンピオンシップ"
       ],
       "venue": "ロフタス・ロード",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-09T04:45+09:00-スウォンジー-ボルトン",
@@ -101,7 +102,8 @@
       "player_leagues": [
         "イングランド・チャンピオンシップ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-09T05:00+09:00-aston-villa-psg",
@@ -127,7 +129,7 @@
         "プレミアリーグ"
       ],
       "venue": "ヴィラ・パーク",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-09T05:00+09:00-bayern-slavia-praha",
@@ -153,7 +155,7 @@
         "ブンデスリーガ"
       ],
       "venue": "アリアンツ・アレーナ",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-09T05:00+09:00-バーミンガム-ワトフォード",
@@ -178,7 +180,7 @@
         "イングランド・チャンピオンシップ"
       ],
       "venue": "セント・アンドルーズ",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-09T18:00+09:00-ガンバ大阪-浦和レッズ",
@@ -203,7 +205,7 @@
         "J1リーグ"
       ],
       "venue": "パナソニック スタジアム 吹田",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-10T02:45+09:00-slovan-bratislava-shakhtar",
@@ -228,7 +230,8 @@
       "player_leagues": [
         "スロバキア・ニケリーガ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-10T04:45+09:00-ダービー-ブリストル・シティ",
@@ -252,7 +255,8 @@
       "player_leagues": [
         "イングランド・チャンピオンシップ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-10T05:00+09:00-psv-atletico-madrid",
@@ -303,7 +307,8 @@
       "player_leagues": [
         "リーグ・アン"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-10T05:00+09:00-liverpool-porto",
@@ -381,7 +386,8 @@
       "player_leagues": [
         "ブンデスリーガ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-11T02:45+09:00-az-sturm-graz",
@@ -409,7 +415,7 @@
         "エールディヴィジ"
       ],
       "venue": "AFASスタディオン",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-11T02:45+09:00-jagiellonia-crystal-palace",
@@ -439,7 +445,8 @@
         "プレミアリーグ",
         "プレミアリーグ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-11T02:45+09:00-copenhagen-lugano",
@@ -463,7 +470,8 @@
       "player_leagues": [
         "デンマーク・スーペルリーガ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-11T02:45+09:00-iberia1999-red-star",
@@ -487,7 +495,8 @@
       "player_leagues": [
         "セルビア・スーペルリーガ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-11T02:45+09:00-freiburg-panathinaikos",
@@ -518,7 +527,7 @@
         "ブンデスリーガ"
       ],
       "venue": "オイローパ・パルク・シュタディオン",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-11T05:00+09:00-lyon-union-sg",
@@ -546,7 +555,7 @@
         "ジュピラー・プロ・リーグ"
       ],
       "venue": "グルパマ・スタジアム",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-11T05:00+09:00-salzburg-sparta-praha",
@@ -570,7 +579,8 @@
       "player_leagues": [
         "オーストリア・ブンデスリーガ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-11T05:00+09:00-real-sociedad-torrense",
@@ -595,7 +605,7 @@
         "ラ・リーガ"
       ],
       "venue": "レアレ・アレーナ",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-11T05:00+09:00-brighton-monaco",
@@ -623,7 +633,7 @@
         "プレミアリーグ"
       ],
       "venue": "アメックス・スタジアム",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-11T05:00+09:00-sint-truiden-ajax",
@@ -657,7 +667,7 @@
         "ジュピラー・プロ・リーグ"
       ],
       "venue": "スタイエン",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-12T04:30+09:00-hamburger-sv-schalke",
@@ -682,7 +692,7 @@
         "ブンデスリーガ"
       ],
       "venue": "フォルクスパルクシュタディオン",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-12T04:45+09:00-genk-oh-leuven",
@@ -709,7 +719,8 @@
         "ジュピラー・プロ・リーグ",
         "ジュピラー・プロ・リーグ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-12T05:00+09:00-ボルトン-レクサム",
@@ -734,7 +745,7 @@
         "イングランド・チャンピオンシップ"
       ],
       "venue": "タフシート・コミュニティ・スタジアム",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-12T05:15+09:00-アカデミコ・ヴィゼウ-アロウカ",
@@ -758,7 +769,8 @@
       "player_leagues": [
         "プリメイラ・リーガ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-12T16:00+09:00-ガンバ大阪-東京ヴェルディ",
@@ -783,7 +795,7 @@
         "J1リーグ"
       ],
       "venue": "パナソニック スタジアム 吹田",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-12T21:00+09:00-ブラウンシュヴァイク-カールスルーエ",
@@ -807,7 +819,8 @@
       "player_leagues": [
         "2.ブンデスリーガ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-12T21:00+09:00-ヘルタ・ベルリン-ダルムシュタット",
@@ -834,7 +847,8 @@
         "2.ブンデスリーガ",
         "2.ブンデスリーガ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-12T21:00+09:00-ホルシュタイン・キール-ハノーファー96",
@@ -868,7 +882,7 @@
         "2.ブンデスリーガ"
       ],
       "venue": "ホルシュタイン・シュタディオン",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-12T21:30+09:00-QPR-ワトフォード",
@@ -893,7 +907,7 @@
         "イングランド・チャンピオンシップ"
       ],
       "venue": "ロフタス・ロード",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-12T23:00+09:00-cagliari-venezia",
@@ -918,7 +932,7 @@
         "セリエA"
       ],
       "venue": "ウニポル・ドムス",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-13T00:00+09:00-ipswich-newcastle",
@@ -943,7 +957,7 @@
         "プレミアリーグ"
       ],
       "venue": "ポートマン・ロード",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-13T00:00+09:00-liverpool-leeds",
@@ -971,7 +985,7 @@
         "プレミアリーグ"
       ],
       "venue": "アンフィールド",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-13T00:00+09:00-kortrijk-lommel",
@@ -995,7 +1009,8 @@
       "player_leagues": [
         "ジュピラー・プロ・リーグ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-13T00:00+09:00-ブラックバーン-ダービー",
@@ -1023,7 +1038,7 @@
         "イングランド・チャンピオンシップ"
       ],
       "venue": "イーウッド・パーク",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-13T00:00+09:00-カーディフ-サウサンプトン",
@@ -1047,7 +1062,8 @@
       "player_leagues": [
         "イングランド・チャンピオンシップ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-13T00:00+09:00-ポーツマス-バーミンガム",
@@ -1071,7 +1087,8 @@
       "player_leagues": [
         "イングランド・チャンピオンシップ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-13T00:00+09:00-シェフィールド・ユナイテッド-バーンリー",
@@ -1095,7 +1112,8 @@
       "player_leagues": [
         "イングランド・チャンピオンシップ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-13T00:00+09:00-ウェストハム-ブリストル・シティ",
@@ -1119,7 +1137,8 @@
       "player_leagues": [
         "イングランド・チャンピオンシップ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-13T02:30+09:00-gladbach-frankfurt",
@@ -1159,7 +1178,7 @@
         "ブンデスリーガ"
       ],
       "venue": "ボルシア・パルク",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-13T04:45+09:00-le-havre-le-mans",
@@ -1190,7 +1209,7 @@
         "リーグ・アン"
       ],
       "venue": "スタッド・オセアーヌ",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-13T20:15+09:00-psv-telstar",
@@ -1215,7 +1234,7 @@
         "エールディヴィジ"
       ],
       "venue": "フィリップス・スタディオン",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-13T21:00+09:00-セント・ジョンストン-レンジャーズ",
@@ -1237,7 +1256,8 @@
       "player_leagues": [
         "スコティッシュ・プレミアシップ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-13T21:30+09:00-anderlecht-charleroi",
@@ -1261,7 +1281,8 @@
       "player_leagues": [
         "ジュピラー・プロ・リーグ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-13T21:30+09:00-ボーフム-ハイデンハイム",
@@ -1286,7 +1307,7 @@
         "2.ブンデスリーガ"
       ],
       "venue": "ヴォノヴィア・ルールシュタディオン",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-13T21:30+09:00-グロイター・フュルト-ヴォルフスブルク",
@@ -1310,7 +1331,8 @@
       "player_leagues": [
         "2.ブンデスリーガ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-13T21:30+09:00-オスナブリュック-ザンクト・パウリ",
@@ -1343,7 +1365,8 @@
         "2.ブンデスリーガ",
         "2.ブンデスリーガ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-13T22:00+09:00-atletico-madrid-valencia",
@@ -1368,7 +1391,8 @@
       "player_leagues": [
         "ラ・リーガ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-13T22:30+09:00-groningen-feyenoord",
@@ -1392,7 +1416,8 @@
       "player_leagues": [
         "エールディヴィジ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-13T23:00+09:00-brighton-everton",
@@ -1417,7 +1442,7 @@
         "プレミアリーグ"
       ],
       "venue": "アメックス・スタジアム",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-13T23:00+09:00-lorient-lille",
@@ -1441,7 +1466,8 @@
       "player_leagues": [
         "リーグ・アン"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-13T23:30+09:00-mainz-freiburg",
@@ -1478,7 +1504,7 @@
         "ブンデスリーガ"
       ],
       "venue": "MEWAアレーナ",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-14T00:00+09:00-club-brugge-westerlo",
@@ -1508,7 +1534,8 @@
         "ジュピラー・プロ・リーグ",
         "ジュピラー・プロ・リーグ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-14T00:45+09:00-az-nec",
@@ -1536,7 +1563,7 @@
         "エールディヴィジ"
       ],
       "venue": "AFASスタディオン",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-14T01:15+09:00-rennes-monaco",
@@ -1560,7 +1587,8 @@
       "player_leagues": [
         "リーグ・アン"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-14T01:30+09:00-hoffenheim-bayern",
@@ -1588,7 +1616,7 @@
         "ブンデスリーガ"
       ],
       "venue": "ライン・ネッカー・アレーナ",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-14T01:30+09:00-coventry-aston-villa",
@@ -1616,7 +1644,7 @@
         "プレミアリーグ"
       ],
       "venue": "コヴェントリー・ビルディング・ソサエティ・アリーナ",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-14T02:30+09:00-real-sociedad-getafe",
@@ -1642,7 +1670,7 @@
         "ラ・リーガ"
       ],
       "venue": "レアレ・アレーナ",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-14T02:30+09:00-mechelen-union-sg",
@@ -1666,7 +1694,8 @@
       "player_leagues": [
         "ジュピラー・プロ・リーグ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-14T03:15+09:00-gent-sint-truiden",
@@ -1699,7 +1728,8 @@
         "ジュピラー・プロ・リーグ",
         "ジュピラー・プロ・リーグ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-14T04:00+09:00-crystal-palace-man-utd",
@@ -1727,7 +1757,7 @@
         "プレミアリーグ"
       ],
       "venue": "セルハースト・パーク",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-14T04:45+09:00-lyon-marseille",
@@ -1752,7 +1782,7 @@
         "リーグ・アン"
       ],
       "venue": "グルパマ・スタジアム",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-15T05:00+09:00-hull-city-tottenham",
@@ -1777,7 +1807,7 @@
         "プレミアリーグ"
       ],
       "venue": "MKMスタジアム",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-16T19:00+09:00-ガンバ大阪-柏レイソル",
@@ -1802,7 +1832,7 @@
         "J1リーグ"
       ],
       "venue": "パナソニック スタジアム 吹田",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-19T02:30+09:00-コトブス-ホルシュタイン・キール",
@@ -1832,7 +1862,8 @@
         "2.ブンデスリーガ",
         "2.ブンデスリーガ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-19T16:00+09:00-ガンバ大阪-FC町田ゼルビア",
@@ -1857,7 +1888,7 @@
         "J1リーグ"
       ],
       "venue": "パナソニック スタジアム 吹田",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-19T21:00+09:00-カールスルーエ-ドレスデン",
@@ -1882,7 +1913,7 @@
         "2.ブンデスリーガ"
       ],
       "venue": "BBBankヴィルトパルク",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-19T21:00+09:00-ザンクト・パウリ-ヘルタ・ベルリン",
@@ -1916,7 +1947,7 @@
         "2.ブンデスリーガ"
       ],
       "venue": "ミラントア・シュタディオン",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-19T21:00+09:00-ヴォルフスブルク-ビーレフェルト",
@@ -1941,7 +1972,7 @@
         "2.ブンデスリーガ"
       ],
       "venue": "フォルクスワーゲン・アレーナ",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-19T21:30+09:00-バーミンガム-ウェストハム",
@@ -1966,7 +1997,7 @@
         "イングランド・チャンピオンシップ"
       ],
       "venue": "セント・アンドルーズ",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-19T21:30+09:00-ブリストル・シティ-カーディフ",
@@ -1991,7 +2022,7 @@
         "イングランド・チャンピオンシップ"
       ],
       "venue": "アシュトン・ゲート",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-20T00:00+09:00-バーンリー-ストーク",
@@ -2016,7 +2047,7 @@
         "イングランド・チャンピオンシップ"
       ],
       "venue": "ターフ・ムーア",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-20T00:00+09:00-サウサンプトン-ブラックバーン",
@@ -2047,7 +2078,7 @@
         "イングランド・チャンピオンシップ"
       ],
       "venue": "セント・メリーズ",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-20T00:00+09:00-レクサム-QPR",
@@ -2071,7 +2102,8 @@
       "player_leagues": [
         "イングランド・チャンピオンシップ"
       ],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2026-12-20T04:30+09:00-ボーフム-マクデブルク",
@@ -2096,7 +2128,7 @@
         "2.ブンデスリーガ"
       ],
       "venue": "ヴォノヴィア・ルールシュタディオン",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-20T21:30+09:00-ダルムシュタット-グロイター・フュルト",
@@ -2124,7 +2156,7 @@
         "2.ブンデスリーガ"
       ],
       "venue": "メルク・シュタディオン・アム・ベレンファルター",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-20T21:30+09:00-ハノーファー96-カイザースラウテルン",
@@ -2149,7 +2181,7 @@
         "2.ブンデスリーガ"
       ],
       "venue": "ハインツ・フォン・ハイデン・アレーナ",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-20T23:30+09:00-レンジャーズ-ハーツ",
@@ -2172,7 +2204,7 @@
         "スコティッシュ・プレミアシップ"
       ],
       "venue": "アイブロックス",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2026-12-21T01:00+09:00-アロウカ-カーザ・ピア",
@@ -2197,7 +2229,7 @@
         "プリメイラ・リーガ"
       ],
       "venue": "エスタディオ・ムニシパル・デ・アロウカ",
-      "commentary": null
+      "commentary": ""
     },
     {
       "id": "2027-03-25T19:00+09:00-japan-tbd",
@@ -2215,7 +2247,8 @@
       "time_tbd": true,
       "player_teams": [],
       "player_leagues": [],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     },
     {
       "id": "2027-03-30T19:00+09:00-japan-tbd",
@@ -2233,7 +2266,8 @@
       "time_tbd": true,
       "player_teams": [],
       "player_leagues": [],
-      "commentary": null
+      "commentary": "",
+      "venue": ""
     }
   ]
 }

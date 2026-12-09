@@ -31,10 +31,13 @@
             android:layout_height="wrap_content"
             android:minHeight="0dp"
             android:minWidth="0dp"
-            android:paddingLeft="10dp"
-            android:paddingRight="10dp"
-            android:text="更新"
-            android:textSize="12sp" />
+            android:background="@android:color/transparent"
+            android:paddingLeft="14dp"
+            android:paddingRight="14dp"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:text="🔄"
+            android:textSize="16sp" />
     </LinearLayout>
 
     <ListView

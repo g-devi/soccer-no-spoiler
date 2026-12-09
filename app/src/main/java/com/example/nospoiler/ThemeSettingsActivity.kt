@@ -17,7 +17,7 @@ class ThemeSettingsActivity : Activity() {
         super.onCreate(savedInstanceState)
         val root = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            setPadding(56, 36, 56, 56)
+            setPadding(36, 36, 36, 56)
             setBackgroundColor(getColor(R.color.bg))
         }
         setContentView(root)
@@ -33,7 +33,7 @@ class ThemeSettingsActivity : Activity() {
                 text = "←"; textSize = 22f; minWidth = 0; minHeight = 0
                 background = null
                 setTextColor(getColor(R.color.accent))
-                setPadding(8, 0, 24, 0)
+                setPadding(0, 0, 12, 0)
                 setOnClickListener { finish() }
             })
             addView(TextView(this@ThemeSettingsActivity).apply {

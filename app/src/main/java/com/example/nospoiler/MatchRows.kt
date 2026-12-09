@@ -68,10 +68,8 @@ class MatchRowAdapter(private val rows: List<MatchRow>) : BaseAdapter() {
                 val timeFmt = DateTimeFormatter.ofPattern("HH:mm")
                 v.findViewById<TextView>(R.id.match_time).text =
                     if (m.timeTbd) "時刻未定" else m.kickoff.format(timeFmt)
-                v.findViewById<TextView>(R.id.match_home).text = m.home
-                v.findViewById<TextView>(R.id.match_away).text = m.away
-                TeamBadge.applyBadge(v.findViewById(R.id.badge_home), m.home)
-                TeamBadge.applyBadge(v.findViewById(R.id.badge_away), m.away)
+                v.findViewById<TextView>(R.id.match_fixture).text =
+                    TeamBadge.fixtureText(v.context, m.home, m.away, m.playerTeams.toSet())
                 val soonView = v.findViewById<TextView>(R.id.match_soon)
                 val within24h = !m.timeTbd &&
                     m.kickoff.isBefore(OffsetDateTime.now(ZoneId.of("Asia/Tokyo")).plusHours(24))
@@ -80,11 +78,12 @@ class MatchRowAdapter(private val rows: List<MatchRow>) : BaseAdapter() {
                 compView.text = m.competitionShort
                 TeamBadge.applyCompetition(compView, m.competitionShort)
                 val playersView = v.findViewById<TextView>(R.id.match_players)
-                if (m.japanesePlayers.isEmpty()) {
+                val playerNames = m.japanesePlayers.filter { it != m.home && it != m.away }
+                if (playerNames.isEmpty()) {
                     playersView.visibility = View.GONE
                 } else {
                     playersView.visibility = View.VISIBLE
-                    playersView.text = m.japanesePlayers.joinToString("、")
+                    playersView.text = playerNames.joinToString("、")
                 }
                 v.findViewById<TextView>(R.id.match_broadcast).text = "📺 " + m.broadcastText
                 val noteView = v.findViewById<TextView>(R.id.match_note)

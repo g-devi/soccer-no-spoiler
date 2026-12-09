@@ -1,6 +1,16 @@
 package com.example.nospoiler
 
+import android.content.Context
+import android.graphics.Bitmap
+import android.graphics.Canvas
 import android.graphics.Color
+import android.graphics.Paint
+import android.graphics.Typeface
+import android.graphics.drawable.BitmapDrawable
+import android.text.Spannable
+import android.text.SpannableStringBuilder
+import android.text.style.ImageSpan
+import android.text.style.StyleSpan
 import android.graphics.drawable.GradientDrawable
 import android.widget.TextView
 
@@ -100,6 +110,88 @@ object TeamBadge {
             cornerRadius = 12f
             setColor(Color.parseColor(color))
         }
+    }
+
+    /**
+     * "badge Home vs badge Away" as one text so long names wrap
+     * together naturally instead of squeezing each other.
+     */
+    fun fixtureText(context: Context, home: String, away: String,
+                    trackedTeams: Set<String> = emptySet()): CharSequence {
+        val sb = SpannableStringBuilder()
+        fun badge(team: String) {
+            val start = sb.length
+            sb.append("○")
+            val size = (26 * context.resources.displayMetrics.density).toInt()
+            val bmp = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888)
+            val canvas = Canvas(bmp)
+            val paint = Paint(Paint.ANTI_ALIAS_FLAG)
+            paint.color = colorFor(team)
+            canvas.drawCircle(size / 2f, size / 2f, size / 2f, paint)
+            paint.color = Color.WHITE
+            paint.textAlign = Paint.Align.CENTER
+            paint.typeface = Typeface.DEFAULT_BOLD
+            val label = labelFor(team)
+            paint.textSize = size * if (label.length >= 3) 0.34f else 0.44f
+            val y = size / 2f - (paint.descent() + paint.ascent()) / 2f
+            canvas.drawText(label, size / 2f, y, paint)
+            val drawable = BitmapDrawable(context.resources, bmp)
+            drawable.setBounds(0, 0, size, size)
+            sb.setSpan(ImageSpan(drawable, ImageSpan.ALIGN_CENTER),
+                start, start + 1, Spannable.SPAN_EXCLUSIVE_EXCLUSIVE)
+            sb.append(" ")
+        }
+        fun name(team: String) {
+            val start = sb.length
+            sb.append(team)
+            if (team in trackedTeams) {
+                sb.setSpan(StyleSpan(Typeface.BOLD), start, sb.length,
+                    Spannable.SPAN_EXCLUSIVE_EXCLUSIVE)
+            }
+        }
+        badge(home); name(home); sb.append(" vs ")
+        badge(away); name(away)
+        return sb
+    }
+
+    /** Circular badge bitmap (for widget RemoteViews). */
+    fun badgeBitmap(context: Context, team: String): Bitmap {
+        val size = (24 * context.resources.displayMetrics.density).toInt()
+        val bmp = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888)
+        val canvas = Canvas(bmp)
+        val paint = Paint(Paint.ANTI_ALIAS_FLAG)
+        paint.color = colorFor(team)
+        canvas.drawCircle(size / 2f, size / 2f, size / 2f, paint)
+        paint.color = Color.WHITE
+        paint.textAlign = Paint.Align.CENTER
+        paint.typeface = Typeface.DEFAULT_BOLD
+        val label = labelFor(team)
+        paint.textSize = size * if (label.length >= 3) 0.34f else 0.44f
+        val y = size / 2f - (paint.descent() + paint.ascent()) / 2f
+        canvas.drawText(label, size / 2f, y, paint)
+        return bmp
+    }
+
+    /** Rounded competition label bitmap (for widget RemoteViews). */
+    fun competitionBitmap(context: Context, competitionShort: String): Bitmap {
+        val density = context.resources.displayMetrics.density
+        val paint = Paint(Paint.ANTI_ALIAS_FLAG)
+        paint.typeface = Typeface.DEFAULT_BOLD
+        paint.textSize = 10f * density
+        val textWidth = paint.measureText(competitionShort)
+        val padX = 6f * density
+        val width = (textWidth + padX * 2).toInt().coerceAtLeast(1)
+        val height = (18f * density).toInt()
+        val bmp = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888)
+        val canvas = Canvas(bmp)
+        paint.color = competitionColorFor(competitionShort)
+        canvas.drawRoundRect(0f, 0f, width.toFloat(), height.toFloat(),
+            6f * density, 6f * density, paint)
+        paint.color = Color.WHITE
+        paint.textAlign = Paint.Align.CENTER
+        val y = height / 2f - (paint.descent() + paint.ascent()) / 2f
+        canvas.drawText(competitionShort, width / 2f, y, paint)
+        return bmp
     }
 
     private fun fallbackColor(name: String): String {

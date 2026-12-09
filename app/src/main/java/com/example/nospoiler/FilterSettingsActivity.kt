@@ -156,7 +156,7 @@ class FilterSettingsActivity : Activity() {
                 minWidth = 0; minHeight = 0
                 background = null
                 setTextColor(getColor(R.color.accent))
-                setPadding(8, 0, 24, 0)
+                setPadding(0, 0, 12, 0)
                 setOnClickListener { finish() }
             })
             addView(TextView(this@FilterSettingsActivity).apply {
